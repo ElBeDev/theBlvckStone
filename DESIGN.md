@@ -85,7 +85,7 @@ Constraints that did not change: the 11-colour palette is locked, there is one d
 - **Amber** is the action: one solid button per view, plus selection, caret and focus ring.
 - **Turquoise** is the technical accent: kicker arrows, progress bars, active tab line, step labels, mono numbering, open accordion icon, list markers.
 - **Rule** (ivory 12%) is the only line colour: card borders, hairlines between rows, section dividers.
-- Turquoise and Stone together form the mark. Coral is for form errors only. Teal, Mint and Mist are unused.
+- The mark is the client's official artwork (`src/components/brand/`, paths verbatim from the .ai). On the dark site: upper triangle in official turquoise #2FB5AF, lower triangle and name in ivory (`ON_DARK`); on light grounds the master colours teal #0B7176, #333333 and #1A1B1B (`ON_LIGHT`). Favicon and app icons use the official filled icon on #E6E6E7. Coral is for form errors only. Teal, Mint and Mist are unused.
 
 ## Typography
 
@@ -105,11 +105,11 @@ Scroll-driven with `motion/react` (`useScroll`, `useTransform`) and Intersection
 
 ## Shapes and elevation
 
-No radius, no shadow, no glass. Separation is hairlines and space. Photos are rectangles without frames. The mark is the only curve (rounded joins); it carries a soft glow in the header, and appears enormous at 7% opacity behind the footer.
+No radius, no shadow, no glass. Separation is hairlines and space. Photos are rectangles without frames. The mark is the only curve (rounded joins). Header and footer use the horizontal lockup (mark with the name beside it, from the official glyphs); the triangles alone appear enormous at 7% opacity behind the footer.
 
 ## Components
 
-`src/components/v4/`: `Display`, `Kicker`, `Button`, `Photo`, `SectionHead`, `PageHero`, `HeroSlides`, `Manifesto`, `SplitFeature`, `PainRail`, `PillarTabs`, `LineList`, `StickySteps`, `Figures`, `Accordion`, `CtaBand`, `AboutSplit`, `ContactBlock`. Layout: `Header`, `Footer`, `LocaleSwitcher`, `LogoMark`. Photos in `public/images/v4/`, addressed through `components/v4/media.ts`.
+`src/components/v4/`: `Display`, `Kicker`, `Button`, `Photo`, `SectionHead`, `PageHero`, `HeroSlides`, `Manifesto`, `SplitFeature`, `PainRail`, `PillarTabs`, `LineList`, `StickySteps`, `Figures`, `Accordion`, `CtaBand`, `AboutSplit`, `ContactBlock`. Layout: `Header`, `Footer`, `LocaleSwitcher`. Brand: `components/brand/Logo` (variants `horizontal`, `lockup`, `icon`). Photos in `public/images/v4/`, addressed through `components/v4/media.ts`.
 
 ## Do's and Don'ts
 

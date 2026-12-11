@@ -7,7 +7,7 @@ import { Link, usePathname } from "@/i18n/navigation";
 import { PRODUCT_CATEGORIES } from "@/lib/product-categories";
 import { CONTACT_DEFAULTS, telHref } from "@/lib/contact";
 import { LocaleSwitcher } from "./LocaleSwitcher";
-import { LogoMark } from "./LogoMark";
+import { Logo } from "@/components/brand/Logo";
 
 // Fixed masthead: menu and two entries at the left, the mark at the centre,
 // language and the action at the right. Transparent over the hero, solid once
@@ -96,8 +96,7 @@ export function Header() {
           </div>
 
           <Link href="/" onClick={close} className="flex items-center gap-2.5" aria-label="The Blvck Stone">
-            <LogoMark className="h-8 w-8 md:h-9 md:w-9" />
-            <span className="v-title hidden text-[1.0625rem] tracking-[0.04em] sm:inline">THE BLVCK STONE</span>
+            <Logo variant="horizontal" title={null} className="h-9 w-auto md:h-11" />
           </Link>
 
           <div className="flex items-center justify-end gap-6">

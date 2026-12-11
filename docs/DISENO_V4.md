@@ -265,7 +265,7 @@ Ninguna foto es de proyectos propios. Cuando el cliente entregue fotos de instal
 - `.impeccable/design.json` sigue describiendo v3; regenerarlo si se vuelve a usar Impeccable.
 - La imagen OG usa Archivo Narrow Bold (estática) porque el generador no lee fuentes variables.
 
-- Logo oficial: el actual es una reconstrucción en SVG; se sustituye cuando llegue el archivo.
+- Logo oficial: integrado el 2026-12-11 desde el .ai del cliente. Pendiente decidir si la paleta del sitio se alinea a los valores exactos del archivo oficial (difieren poco del brief).
 - Fotos de proyectos reales y casos con cifras: pendientes del cliente.
 - Una sección clara (como la referencia) queda descartada por la decisión de tema oscuro único; si el cliente la quiere ver, se prueba solo en el bloque de proceso.
 - Revisión legal del contenido sensible (inversión a tasa fija, programa de productividad) sigue pendiente.
@@ -277,5 +277,6 @@ Ninguna foto es de proyectos propios. Cuando el cliente entregue fotos de instal
 | 2026-12-11 | Plan v4 escrito; referencia analizada; 50 fotos seleccionadas de Unsplash y optimizadas en `public/images/v4/` |
 | 2026-12-11 | Fases 1 a 8 implementadas: fundaciones, encabezado y pie, inicio completo, contenido extendido ES/EN (`home`, `lines`, `sectors` en `messages/*.json`), cinco páginas de línea, Productos, Soluciones, Nosotros, Contacto, Casos, Blog, Legales, Gracias, 404 e imagen OG. `components/void` retirado. `DESIGN.md` reescrito para v4 |
 | 2026-12-11 | Publicado en producción desde `main`. |
+| 2026-12-11 | Logo oficial integrado (vectorial del .ai): encabezado y pie con la versión horizontal, favicon e íconos con el ícono relleno oficial, imagen OG; archivos en `public/brand/` |
 | 2026-12-11 | Hero cambiado: se retira `IntroReel` (tira de fotos chicas) por `HeroSlides` a pantalla completa con fotos que se alternan |
 | 2026-12-11 | Fase 9: lint y build limpios; escaneo sin desbordes horizontales ni palabras partidas en 23 rutas ES/EN a 390, 768, 1024 y 1440 px; revisión visual en escritorio y móvil |

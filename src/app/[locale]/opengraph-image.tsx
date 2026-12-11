@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { logoSvg, ON_DARK } from "@/components/brand/logo-svg";
 
 export const alt = "The Blvck Stone";
 export const size = { width: 1200, height: 630 };
@@ -32,9 +33,8 @@ export default async function OpenGraphImage({
     ? "Energy, fleets, financing, construction and tax strategy in one proposal."
     : "Energía, flotas, financiamiento, construcción y estrategia fiscal en una sola propuesta.";
   const kicker = en ? "END-TO-END INDUSTRIAL INTEGRATION" : "INTEGRACIÓN INDUSTRIAL DE PUNTA A PUNTA";
-  const wordmark = "THE BLVCK STONE";
   const [display, body, mono] = await Promise.all([
-    loadFont("Archivo+Narrow", "wght@700", hook.toUpperCase() + wordmark),
+    loadFont("Archivo+Narrow", "wght@700", hook.toUpperCase()),
     loadFont("Archivo", "wght@400", sub),
     loadFont("JetBrains+Mono", "wght@500", kicker),
   ]);
@@ -59,13 +59,12 @@ export default async function OpenGraphImage({
           fontFamily: "Archivo",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-          <svg width="48" height="48" viewBox="0 0 100 100" fill="none" strokeLinejoin="round" strokeLinecap="round">
-            <path d="M 42 10 L 68 50 L 54 50 Q 50 50 50 54 L 50 58 L 12 58 Z" stroke="#1bbcb4" strokeWidth="6" />
-            <path d="M 50 50 L 92 50 L 71 88 Z" stroke="#6b7a80" strokeWidth="6" />
-          </svg>
-          <span style={{ fontSize: 28, fontFamily: "Display", letterSpacing: "0.04em" }}>{wordmark}</span>
-        </div>
+        <img
+          src={`data:image/svg+xml;base64,${Buffer.from(logoSvg("horizontal", ON_DARK)).toString("base64")}`}
+          width={168}
+          height={80}
+          alt=""
+        />
         <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
           <div style={{ fontSize: 20, fontFamily: "Mono", letterSpacing: "0.12em", color: "#1bbcb4" }}>{kicker}</div>
           <div style={{ fontSize: 104, lineHeight: 1, maxWidth: 1050, fontFamily: "Display", textTransform: "uppercase" }}>{hook}</div>

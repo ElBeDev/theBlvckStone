@@ -302,9 +302,6 @@ a {
 
 /* ---------- Misc ---------- */
 
-.glow {
-  filter: drop-shadow(0 0 5px rgb(245 248 247 / 0.45)) drop-shadow(0 0 14px rgb(27 188 180 / 0.2));
-}
 
 /* Horizontal rail: native scroll, no visible bar, snap per card. */
 .rail {

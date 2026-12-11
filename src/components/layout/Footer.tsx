@@ -2,7 +2,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { CONTACT_DEFAULTS, telHref } from "@/lib/contact";
 import { PRODUCT_CATEGORIES } from "@/lib/product-categories";
-import { LogoMark } from "./LogoMark";
+import { Logo } from "@/components/brand/Logo";
 
 // The last screen: the index in the display voice at the centre, phone and
 // email at either side, the mark enormous and faint behind, legal at the foot.
@@ -27,7 +27,7 @@ export function Footer() {
   return (
     <footer className="relative isolate overflow-hidden border-t border-rule">
       <div className="pointer-events-none absolute -left-[12vw] -top-[6vw] -z-10 w-[62vw] max-w-[56rem] opacity-[0.07]" aria-hidden="true">
-        <LogoMark className="h-auto w-full [filter:none]" registered={false} />
+        <Logo variant="icon" title={null} colors={{ top: "#f5f8f7", bottom: "#f5f8f7", text: "#f5f8f7" }} className="h-auto w-full" />
       </div>
 
       <div className="mx-auto max-w-7xl px-5 pb-10 pt-24 md:px-8 md:pt-32">
@@ -82,8 +82,7 @@ export function Footer() {
             © {year} The Blvck Stone. <span className="block sm:inline">{tFooter("offices")}</span>
           </p>
           <Link href="/" className="flex items-center justify-start gap-2.5 md:justify-center" aria-label="The Blvck Stone">
-            <LogoMark className="h-7 w-7" />
-            <span className="v-title text-base tracking-[0.04em]">THE BLVCK STONE</span>
+            <Logo variant="horizontal" title={null} className="h-10 w-auto" />
           </Link>
           <ul className="flex flex-wrap gap-x-6 gap-y-2 md:justify-end">
             {legal.map((link) => (
