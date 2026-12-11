@@ -201,6 +201,23 @@ a {
   pointer-events: none;
   z-index: 1;
 }
+/* The hero keeps more of each photo's own light: the same petrol wash,
+   lighter, so the opening screen reads as photography, not a tint. */
+.hero-photo {
+  background: var(--color-petrol);
+}
+.hero-photo img {
+  filter: saturate(0.6) contrast(1.12) brightness(0.9);
+}
+.hero-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--color-petrol);
+  mix-blend-mode: color;
+  opacity: 0.4;
+  pointer-events: none;
+}
 .wash-plane::before {
   content: "";
   position: absolute;

@@ -74,7 +74,7 @@ The working document, in Spanish and with the full rationale, page map, extended
 
 ## Overview
 
-Structure and rhythm follow the reference the client chose (cryox.be): an opening reel of small photos that opens to a full-screen hero, a manifesto that lights up word by word while pinned, a photo with chips beside text, a horizontal rail of problem cards, a full-bleed section with rotating pillar tabs, steps with a sticky photo that changes, an accordion of sectors, a centred closing ask, and a footer whose index is set in giant type. Content, colours, type and photos are The Blvck Stone's own.
+Structure and rhythm follow the reference the client chose (cryox.be): a full-screen hero whose photos take turns with a slow push-in, a manifesto that lights up word by word while pinned, a photo with chips beside text, a horizontal rail of problem cards, a full-bleed section with rotating pillar tabs, steps with a sticky photo that changes, an accordion of sectors, a centred closing ask, and a footer whose index is set in giant type. Content, colours, type and photos are The Blvck Stone's own.
 
 Constraints that did not change: the 11-colour palette is locked, there is one dark theme across the whole site (no light sections), nothing is invented (pending items are shown as pending), no supplier or third-party brands, no em or en dashes in visible text.
 
@@ -101,7 +101,7 @@ Content column 80rem with 20 / 32px gutters. Sections 96px (mobile) to 128 to 14
 
 ## Motion
 
-Scroll-driven with `motion/react` (`useScroll`, `useTransform`) and IntersectionObserver; no scroll hijacking. `IntroReel` (230vh, sticky): centre photo clip-path opens from a small box to full bleed, side photos slide out, title rises. `Manifesto` (220 to 280vh, sticky): word opacity 0.14 to 1 by progress, turquoise progress bar. `PillarTabs`: 6s per tab, paused on hover. `StickySteps`: active step at the screen's middle, photo crossfade 700ms. Under 768px the reel starts open; with `prefers-reduced-motion` nothing is pinned, the reel is open, the manifesto is lit and tabs do not rotate.
+Scroll-driven with `motion/react` (`useScroll`, `useTransform`) and IntersectionObserver; no scroll hijacking. `HeroSlides` (100svh): four photos crossfade every 7s with an 8s push-in (scale 1.1 to 1), a turquoise progress line per slide in the foot bar, paused on hover; on scroll the photo drifts down 16% and the title fades. Hero photos take a lighter wash (`.hero-photo`: saturation 0.6, petrol at 40%). `Manifesto` (220 to 280vh, sticky): word opacity 0.14 to 1 by progress, turquoise progress bar. `PillarTabs`: 6s per tab, paused on hover. `StickySteps`: active step at the screen's middle, photo crossfade 700ms. With `prefers-reduced-motion` nothing is pinned, the hero does not rotate, push in or drift, the manifesto is lit and tabs do not rotate.
 
 ## Shapes and elevation
 
@@ -109,7 +109,7 @@ No radius, no shadow, no glass. Separation is hairlines and space. Photos are re
 
 ## Components
 
-`src/components/v4/`: `Display`, `Kicker`, `Button`, `Photo`, `SectionHead`, `PageHero`, `IntroReel`, `Manifesto`, `SplitFeature`, `PainRail`, `PillarTabs`, `LineList`, `StickySteps`, `Figures`, `Accordion`, `CtaBand`, `AboutSplit`, `ContactBlock`. Layout: `Header`, `Footer`, `LocaleSwitcher`, `LogoMark`. Photos in `public/images/v4/`, addressed through `components/v4/media.ts`.
+`src/components/v4/`: `Display`, `Kicker`, `Button`, `Photo`, `SectionHead`, `PageHero`, `HeroSlides`, `Manifesto`, `SplitFeature`, `PainRail`, `PillarTabs`, `LineList`, `StickySteps`, `Figures`, `Accordion`, `CtaBand`, `AboutSplit`, `ContactBlock`. Layout: `Header`, `Footer`, `LocaleSwitcher`, `LogoMark`. Photos in `public/images/v4/`, addressed through `components/v4/media.ts`.
 
 ## Do's and Don'ts
 

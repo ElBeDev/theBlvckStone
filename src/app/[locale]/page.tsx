@@ -9,7 +9,7 @@ import { ContactBlock } from "@/components/v4/ContactBlock";
 import { CtaBand } from "@/components/v4/CtaBand";
 import { Display } from "@/components/v4/Display";
 import { Figures, type Figure } from "@/components/v4/Figures";
-import { IntroReel } from "@/components/v4/IntroReel";
+import { HeroSlides } from "@/components/v4/HeroSlides";
 import { Kicker } from "@/components/v4/Kicker";
 import { LineList, type LineItem } from "@/components/v4/LineList";
 import { Manifesto } from "@/components/v4/Manifesto";
@@ -40,6 +40,7 @@ type Sector = { icon: string; title: string; text: string; lines: string[]; imag
 type Step = { title: string; text: string };
 
 const STEP_PHOTOS = ["tablero-medicion", "firma-oscura", "tecnico-tablero", "bess-pasillo"];
+const HERO_PHOTOS = ["corte-chispas", "subestacion-noche", "solar-techo-industrial", "ev-conector"];
 
 export default async function HomePage({
   params,
@@ -77,16 +78,14 @@ export default async function HomePage({
 
   return (
     <>
-      <IntroReel images={[v4("solar-detalle"), v4("bess-celdas"), v4("subestacion-noche"), v4("corte-chispas"), v4("ev-conector")]}>
-        <div className="mx-auto flex max-w-7xl flex-col items-center px-5 pb-14 text-center md:px-8 md:pb-20">
-          <Kicker className="mb-6">{t("kicker")}</Kicker>
-          <Display text={t("hook")} as="h1" size="hero" measure={19} className="mx-auto" />
-          <p className="v-body mx-auto mt-6 max-w-[52ch] text-base leading-relaxed text-ink-1 md:text-lg">{t("sub")}</p>
-          <div className="mt-8">
-            <Button label={tCta("demo")} />
-          </div>
+      <HeroSlides slides={HERO_PHOTOS.map((name, i) => ({ image: v4(name), label: (t.raw("slides") as string[])[i] }))}>
+        <Kicker className="mb-6">{t("kicker")}</Kicker>
+        <Display text={t("hook")} as="h1" size="hero" measure={16} />
+        <div className="mt-8 flex flex-col items-start gap-8 lg:flex-row lg:items-end lg:justify-between">
+          <p className="v-body max-w-[46ch] text-lg leading-relaxed text-ink-1 md:text-xl">{t("sub")}</p>
+          <Button label={tCta("demo")} />
         </div>
-      </IntroReel>
+      </HeroSlides>
 
       <Manifesto kicker={<Kicker>{t("manifesto.kicker")}</Kicker>} text={t("manifesto.text")} />
 

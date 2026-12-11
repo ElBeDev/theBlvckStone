@@ -12,7 +12,7 @@ Documento de trabajo del rediseño iniciado el 2026-12-11. Sustituye a `docs/DIS
 
 | Patrón de la referencia | Cómo se traduce aquí |
 |---|---|
-| Intro: tira de fotos pequeñas que se abre a pantalla completa al hacer scroll | `IntroReel`: cinco fotos de las cinco líneas; la central crece hasta ser el fondo del hero |
+| Intro: tira de fotos pequeñas que se abre a pantalla completa al hacer scroll | Descartado el 2026-12-11 (al cliente le pareció raro, fotos chicas). Sustituido por `HeroSlides`: hero a pantalla completa desde el inicio, cuatro fotos que se alternan con acercamiento lento y barra de progreso con el tema de cada foto |
 | Titular enorme, condensado, en mayúsculas, centrado sobre la foto, con una micro-etiqueta mono encima y un solo botón | Hero con Archivo condensada 800, etiqueta mono con flecha en turquesa, botón ámbar |
 | Manifiesto fijo (pinned): la frase se revela línea por línea mientras se hace scroll, con barra de progreso | `Manifesto`: la frase de posicionamiento ("un instalador vende equipo, un banco vende crédito…") |
 | Bloque foto + chips sobre la foto + texto y botón | `SplitFeature`: "Una sola propuesta" con los seis compromisos como chips |
@@ -105,7 +105,7 @@ Todos en `src/components/v4/`. Los de `src/components/void/` se retiran cuando y
 | `Display` | servidor | Titular condensado con `fit` y tamaños por breakpoint (`hero`, `xl`, `lg`, `md`) |
 | `Button` | servidor | Botón ámbar (`solid`) o contorno marfil (`ghost`), con flecha |
 | `Photo` | servidor | Foto con lavado petróleo (`plane` a sangre o `inline`) |
-| `IntroReel` | cliente | Cinco fotos en fila; con scroll la central crece hasta cubrir la pantalla y aparece el titular. Sin movimiento reducido: hero estático |
+| `HeroSlides` | cliente | Hero a pantalla completa: cuatro fotos (corte con chispas, subestación de noche, techo solar, conector EV) se alternan cada 7 s con acercamiento lento; barra inferior con número, tema y progreso; al hacer scroll la foto baja y el titular se desvanece. Lavado petróleo más ligero (`.hero-photo`) para que la foto conserve luz. Con movimiento reducido: estático |
 | `Manifesto` | cliente | Sección fija de 250 vh; las palabras pasan de 15% a 100% de brillo según el progreso; barra de progreso turquesa |
 | `SplitFeature` | servidor | Foto con chips encima + titular, texto y botón |
 | `PainRail` | cliente | Carrusel horizontal de tarjetas con filete e icono; arrastre, rueda horizontal y botones |
@@ -128,7 +128,7 @@ Rutas sin cambio: `/`, `/productos`, `/productos/{5 líneas}`, `/soluciones`, `/
 
 ### Inicio (`/`)
 
-1. **IntroReel + Hero.** Etiqueta "Integración industrial de punta a punta". Titular "Toda tu planta, un solo responsable." Botón "Solicitar evaluación sin costo".
+1. **HeroSlides.** Etiqueta "Integración industrial de punta a punta". Titular "Toda tu planta, un solo responsable." Botón "Solicitar evaluación sin costo".
 2. **Manifiesto.** "Donde un instalador vende equipo, un banco vende crédito y un despacho vende la deducción, nosotros entregamos las tres cosas en una sola propuesta."
 3. **SplitFeature "Una sola propuesta técnico-económica".** Chips: Diagnóstico sin costo · Ingeniería a tu curva de carga · Tecnología certificada · Forma de pago a la medida · Deducción del 100% · Comisionamiento incluido.
 4. **PainRail "Tu recibo de CFE ya trae el diagnóstico".** Siete tarjetas: picos de demanda en punta, factor de potencia menor a 90%, apagones, flota a gasolina, inversión inicial detenida en comité, deducción sin aprovechar, naves con calor, filtraciones y corrosión.
@@ -181,19 +181,19 @@ Misma información, en la nueva voz: titulares condensados, etiquetas mono, pane
 
 | Archivo | ID de Unsplash | Uso previsto |
 |---|---|---|
-| subestacion-noche | photo-1509391111737-9b07f052f6b6 | Hero (foto central del IntroReel) |
+| subestacion-noche | photo-1509391111737-9b07f052f6b6 | Hero (HeroSlides 02) |
 | subestacion-vertical | photo-1714480293865-f579982ba5a0 | Hero en móvil, Energía |
-| corte-chispas | photo-1508465818649-14a170138405 | IntroReel, Construcción |
-| solar-detalle | photo-1724041875334-0a6397111c7e | IntroReel, Energía |
-| solar-techo-industrial | photo-1613665813446-82a78c468a1d | Energía, Soluciones industrial |
+| corte-chispas | photo-1508465818649-14a170138405 | Hero (HeroSlides 01), Construcción |
+| solar-detalle | photo-1724041875334-0a6397111c7e | Energía |
+| solar-techo-industrial | photo-1613665813446-82a78c468a1d | Hero (HeroSlides 03), Energía, Soluciones |
 | solar-instalacion | photo-1668097613572-40b7c11c8727 | Paso de instalación |
 | solar-modulos | photo-1679046410011-b6bf7ce71f22 | Energía |
 | bess-pasillo | photo-1584169417032-d34e8d805e8b | Paso de operación, Energía |
-| bess-celdas | photo-1742899273038-67ff67477663 | IntroReel, Energía |
+| bess-celdas | photo-1742899273038-67ff67477663 | Energía, Cinco líneas |
 | bess-sala | photo-1784652852605-6945598f2af3 | Energía |
 | bess-gabinetes | photo-1775519520494-d12d91797a01 | Energía |
 | tablero-interruptores | photo-1780444745115-a58369e913ee | Tarjetas |
-| ev-conector | photo-1593941707874-ef25b8b4a92b | IntroReel, Electromovilidad |
+| ev-conector | photo-1593941707874-ef25b8b4a92b | Hero (HeroSlides 04), Electromovilidad |
 | ev-clavija | photo-1593941707882-a5bba14938c7 | Electromovilidad |
 | soldadura | photo-1504328345606-18bbc8c9d7d1 | Construcción |
 | esmeril-chispas | photo-1564182998523-6923112e7d6b | Construcción |
@@ -239,8 +239,8 @@ Ninguna foto es de proyectos propios. Cuando el cliente entregue fotos de instal
 ## 8. Movimiento y accesibilidad
 
 - Toda animación de scroll se calcula con `motion/react` (`useScroll`, `useTransform`), sin bloquear el scroll nativo.
-- `prefers-reduced-motion: reduce`: sin intro animada (hero estático), manifiesto ya revelado, pestañas sin rotación automática, carrusel sin inercia.
-- En móvil (menos de 768 px) el IntroReel arranca ya abierto y el manifiesto se acorta a 180 vh.
+- `prefers-reduced-motion: reduce`: hero sin rotación, acercamiento ni desplazamiento, manifiesto ya revelado, pestañas sin rotación automática, carrusel sin inercia.
+- En móvil el manifiesto se acorta a 220 vh.
 - Contraste: texto de cuerpo en marfil 74% o más sobre negro base; marfil 30% solo en display.
 - Acordeones y pestañas con `aria-expanded`, `aria-selected` y foco visible ámbar.
 - Carrusel navegable con teclado (botones anterior/siguiente) y con scroll horizontal nativo.
@@ -277,4 +277,5 @@ Ninguna foto es de proyectos propios. Cuando el cliente entregue fotos de instal
 | 2026-12-11 | Plan v4 escrito; referencia analizada; 50 fotos seleccionadas de Unsplash y optimizadas en `public/images/v4/` |
 | 2026-12-11 | Fases 1 a 8 implementadas: fundaciones, encabezado y pie, inicio completo, contenido extendido ES/EN (`home`, `lines`, `sectors` en `messages/*.json`), cinco páginas de línea, Productos, Soluciones, Nosotros, Contacto, Casos, Blog, Legales, Gracias, 404 e imagen OG. `components/void` retirado. `DESIGN.md` reescrito para v4 |
 | 2026-12-11 | Publicado en producción desde `main`. |
+| 2026-12-11 | Hero cambiado: se retira `IntroReel` (tira de fotos chicas) por `HeroSlides` a pantalla completa con fotos que se alternan |
 | 2026-12-11 | Fase 9: lint y build limpios; escaneo sin desbordes horizontales ni palabras partidas en 23 rutas ES/EN a 390, 768, 1024 y 1440 px; revisión visual en escritorio y móvil |

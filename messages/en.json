@@ -526,7 +526,13 @@
       "title": "Talk to the people who will visit your plant.",
       "text": "Call or write to us directly. We reply within 48 business hours with a first proposal.",
       "emailLabel": "Email"
-    }
+    },
+    "slides": [
+      "Construction and steelwork",
+      "Electrical infrastructure",
+      "Rooftop solar generation",
+      "Charging for electric fleets"
+    ]
   },
   "sectors": [
     {

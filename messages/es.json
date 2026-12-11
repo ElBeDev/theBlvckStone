@@ -526,7 +526,13 @@
       "title": "Habla con quien va a visitar tu planta.",
       "text": "Llámanos o escríbenos directamente. Respondemos en menos de 48 horas hábiles con una primera propuesta.",
       "emailLabel": "Correo"
-    }
+    },
+    "slides": [
+      "Construcción y estructura",
+      "Infraestructura eléctrica",
+      "Generación solar en cubierta",
+      "Carga para flotas eléctricas"
+    ]
   },
   "sectors": [
     {
