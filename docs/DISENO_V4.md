@@ -261,7 +261,7 @@ Ninguna foto es de proyectos propios. Cuando el cliente entregue fotos de instal
 
 ## 10. Abierto
 
-- Vista previa de la rama `redesign-v4`: https://the-blvck-stone-git-redesign-v4-bernardps-projects-7a5c462a.vercel.app/es (se actualiza con cada push a la rama). Producción (`the-blvck-stone.vercel.app`) sigue en v3 hasta que el cliente apruebe y se fusione a `main`.
+- Publicado en producción (https://the-blvck-stone.vercel.app) el 2026-12-11, directo desde `main`.
 - `.impeccable/design.json` sigue describiendo v3; regenerarlo si se vuelve a usar Impeccable.
 - La imagen OG usa Archivo Narrow Bold (estática) porque el generador no lee fuentes variables.
 
@@ -275,5 +275,6 @@ Ninguna foto es de proyectos propios. Cuando el cliente entregue fotos de instal
 | Fecha | Cambio |
 |---|---|
 | 2026-12-11 | Plan v4 escrito; referencia analizada; 50 fotos seleccionadas de Unsplash y optimizadas en `public/images/v4/` |
-| 2026-12-11 | Fases 1 a 8 implementadas en la rama `redesign-v4`: fundaciones, encabezado y pie, inicio completo, contenido extendido ES/EN (`home`, `lines`, `sectors` en `messages/*.json`), cinco páginas de línea, Productos, Soluciones, Nosotros, Contacto, Casos, Blog, Legales, Gracias, 404 e imagen OG. `components/void` retirado. `DESIGN.md` reescrito para v4 |
+| 2026-12-11 | Fases 1 a 8 implementadas: fundaciones, encabezado y pie, inicio completo, contenido extendido ES/EN (`home`, `lines`, `sectors` en `messages/*.json`), cinco páginas de línea, Productos, Soluciones, Nosotros, Contacto, Casos, Blog, Legales, Gracias, 404 e imagen OG. `components/void` retirado. `DESIGN.md` reescrito para v4 |
+| 2026-12-11 | Publicado en producción desde `main`. |
 | 2026-12-11 | Fase 9: lint y build limpios; escaneo sin desbordes horizontales ni palabras partidas en 23 rutas ES/EN a 390, 768, 1024 y 1440 px; revisión visual en escritorio y móvil |
