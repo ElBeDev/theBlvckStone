@@ -1,20 +1,25 @@
 import { useTranslations } from "next-intl";
-import { Link } from "@/i18n/navigation";
-import { CAPS, fit } from "@/components/void/fit";
+import { Button } from "@/components/v4/Button";
+import { Display } from "@/components/v4/Display";
+import { Kicker } from "@/components/v4/Kicker";
+import { Photo } from "@/components/v4/Photo";
+import { v4 } from "@/components/v4/media";
 
 export default function LocaleNotFound() {
   const t = useTranslations("pages.notFound");
   const tCta = useTranslations("cta");
 
   return (
-    <section className="mx-auto max-w-7xl px-5 py-32 md:px-8 md:py-44">
-      <h1 data-depth={0} style={fit(t("title"))} className={`v-display fit max-w-[14ch] ${CAPS.page}`}>
-        {t("title")}
-      </h1>
-      <p className="v-body mt-8 max-w-[46ch] text-xl leading-snug text-ink-1 md:text-2xl">{t("description")}</p>
-      <Link href="/" className="mt-12 inline-block text-lg font-bold text-signal">
-        {tCta("backHome")}
-      </Link>
+    <section className="relative isolate overflow-hidden">
+      <Photo src={v4("nave-oscura")} plane />
+      <div className="mx-auto flex min-h-[90svh] max-w-7xl flex-col items-center justify-center px-5 pb-24 pt-36 text-center md:px-8">
+        <Kicker className="mb-7">404</Kicker>
+        <Display text={t("title")} as="h1" size="xl" measure={16} className="mx-auto" />
+        <p className="v-body mx-auto mt-8 max-w-[46ch] text-lg text-ink-1 md:text-xl">{t("description")}</p>
+        <div className="mt-12">
+          <Button href="/" label={tCta("backHome")} />
+        </div>
+      </div>
     </section>
   );
 }

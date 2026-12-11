@@ -1,17 +1,15 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { db } from "@/db";
 import { siteSettings } from "@/db/schema";
-import { ContactForm } from "@/components/ContactForm";
-import { CAPS, fit } from "@/components/void/fit";
+import { CONTACT_DEFAULTS, telHref } from "@/lib/contact";
 import { pageMetadata } from "@/lib/metadata";
+import { ContactForm } from "@/components/ContactForm";
+import { Display } from "@/components/v4/Display";
+import { Kicker } from "@/components/v4/Kicker";
+import { Photo } from "@/components/v4/Photo";
+import { v4 } from "@/components/v4/media";
 
 export const dynamic = "force-dynamic";
-
-const DEFAULTS = {
-  contact_phone_karla: "+52 442 790 8598",
-  contact_phone_juan_carlos: "+52 442 809 9488",
-  contact_email: "contacto@the-blvckstone.com",
-};
 
 // An address may break after the @, never at the hyphen in the domain.
 function BreakAtAt({ value }: { value: string }) {
@@ -48,42 +46,44 @@ export default async function ContactoPage({
     getTranslations("pages.contacto"),
     db ? db.select().from(siteSettings) : Promise.resolve([]),
   ]);
-  const values = { ...DEFAULTS, ...Object.fromEntries(rows.map((row) => [row.key, row.value])) };
+  const values = { ...CONTACT_DEFAULTS, ...Object.fromEntries(rows.map((row) => [row.key, row.value])) };
 
   const contacts = [
-    { label: "Karla Arizmendi", value: values.contact_phone_karla, href: `tel:${values.contact_phone_karla.replace(/\s/g, "")}` },
-    { label: "Juan Carlos Meza", value: values.contact_phone_juan_carlos, href: `tel:${values.contact_phone_juan_carlos.replace(/\s/g, "")}` },
+    { label: "Karla Arizmendi", value: values.contact_phone_karla, href: telHref(values.contact_phone_karla) },
+    { label: "Juan Carlos Meza", value: values.contact_phone_juan_carlos, href: telHref(values.contact_phone_juan_carlos) },
     { label: t("emailLabel"), value: values.contact_email, href: `mailto:${values.contact_email}` },
   ];
 
   return (
-    <div className="mx-auto max-w-7xl px-5 pb-24 pt-16 md:px-8 md:pt-24">
-      <h1 data-depth={0} style={fit(t("title"))} className={`v-display fit max-w-[14ch] ${CAPS.page}`}>
-        {t("title")}
-      </h1>
-      <p className="v-body mt-8 max-w-[46ch] text-xl leading-snug text-ink-1 md:text-2xl">{t("description")}</p>
+    <div className="mx-auto max-w-7xl px-5 pb-24 pt-36 md:px-8 md:pb-32 md:pt-44">
+      <Kicker className="mb-7">{t("kicker")}</Kicker>
+      <Display text={t("title")} as="h1" size="xl" measure={16} />
+      <p className="v-body mt-8 max-w-[50ch] text-lg leading-relaxed text-ink-1 md:text-xl">{t("description")}</p>
 
-      <div className="mt-20 grid gap-16 lg:grid-cols-12 lg:gap-20">
-        <section className="lg:col-span-7">
+      <div className="mt-16 grid gap-12 lg:mt-24 lg:grid-cols-12 lg:gap-16">
+        <section className="border border-rule p-6 sm:p-10 lg:col-span-7">
+          <Kicker className="mb-10">{t("formKicker")}</Kicker>
           <ContactForm />
         </section>
-        <section className="lg:col-span-5">
-          <ul className="space-y-8">
+        <aside className="lg:col-span-5">
+          <Kicker className="mb-8">{t("directKicker")}</Kicker>
+          <ul className="border-t border-rule">
             {contacts.map((item) => (
-              <li key={item.label}>
-                <p className="text-base text-ink-2">{item.label}</p>
-                <a href={item.href} data-depth={0} className="v-title mt-1 block text-2xl hover:text-signal md:text-3xl lg:text-2xl xl:text-3xl">
+              <li key={item.label} className="border-b border-rule py-6">
+                <p className="v-mono text-ink-2">{item.label}</p>
+                <a href={item.href} className="mt-2 block text-2xl font-bold hover:text-signal md:text-[1.75rem]">
                   <BreakAtAt value={item.value} />
                 </a>
               </li>
             ))}
-            <li>
-              <p className="text-base text-ink-2">{t("officesLabel")}</p>
-              <p data-depth={0} className="v-title mt-1 text-2xl md:text-3xl lg:text-2xl xl:text-3xl">{t("offices")}</p>
-              <p className="mt-1 text-lg text-ink-1">{t("logistics")}</p>
+            <li className="border-b border-rule py-6">
+              <p className="v-mono text-ink-2">{t("officesLabel")}</p>
+              <p className="v-title mt-2 text-2xl md:text-[1.75rem]">{t("offices")}</p>
+              <p className="mt-1 text-base text-ink-1">{t("logistics")}</p>
             </li>
           </ul>
-        </section>
+          <Photo src={v4("tecnico-careta")} sizes="(min-width: 1024px) 35vw, 100vw" className="mt-10 aspect-[4/3]" />
+        </aside>
       </div>
     </div>
   );

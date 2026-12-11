@@ -7,8 +7,8 @@ import { Link, useRouter } from "@/i18n/navigation";
 
 // Fields are bare: a label, then the value riding a single underline.
 const inputClasses =
-  "mt-2 w-full border-0 border-b border-ink-3 bg-transparent px-0 py-3 text-xl text-ink-0 placeholder:text-ink-3 transition-colors focus:border-signal focus:outline-none";
-const labelClasses = "block text-base text-ink-1";
+  "mt-2 w-full border-0 border-b border-ink-3 bg-transparent px-0 py-3 text-lg text-ink-0 placeholder:text-ink-3 transition-colors focus:border-signal focus:outline-none";
+const labelClasses = "v-mono block text-ink-1";
 
 export function ContactForm() {
   const t = useTranslations("contact");
@@ -59,7 +59,7 @@ export function ContactForm() {
       </div>
 
       <label className="flex items-start gap-4 text-base text-ink-1">
-        <input type="checkbox" name="consent" required className="mt-1.5 h-5 w-5 accent-amber" />
+        <input type="checkbox" name="consent" required className="mt-1 h-5 w-5 accent-amber" />
         <span>
           {t("consent")}{" "}
           <Link href="/legal/aviso-de-privacidad" className="font-bold text-ink-0 underline">
@@ -74,10 +74,10 @@ export function ContactForm() {
         <button
           type="submit"
           disabled={status === "sending"}
-          className="inline-flex items-center justify-center gap-3 bg-signal px-8 py-5 text-lg font-bold text-void transition-transform hover:-translate-y-0.5 disabled:opacity-60 md:text-xl"
+          className="inline-flex items-center justify-center gap-3 bg-signal px-7 py-4 text-base font-extrabold uppercase tracking-[0.02em] text-petrol transition-[transform,background-color] [font-variation-settings:'wdth'_75] hover:-translate-y-0.5 hover:bg-ivory disabled:opacity-60 md:text-lg"
         >
           {status === "sending" ? t("sending") : t("submit")}
-          <ArrowRight size={24} weight="bold" />
+          <ArrowRight size={20} weight="bold" />
         </button>
         {status === "error" && <p className="text-base text-coral">{t("error")}</p>}
       </div>

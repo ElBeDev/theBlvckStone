@@ -10,7 +10,7 @@ export function LocaleSwitcher() {
   const router = useRouter();
 
   return (
-    <div className="flex items-center gap-2 text-base font-bold">
+    <div className="v-mono flex items-center gap-2">
       {routing.locales.map((loc, i) => (
         <span key={loc} className="flex items-center gap-2">
           {i > 0 && <span className="text-ink-3">/</span>}

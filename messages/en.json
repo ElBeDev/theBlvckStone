@@ -34,7 +34,10 @@
     "terminos": "Terms of Service",
     "cookies": "Cookies",
     "offices": "Polanco, Mexico City. Logistics hub in Guadalajara, Jalisco.",
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "callUs": "Call us",
+    "writeUs": "Write to us",
+    "menuTitle": "Navigation"
   },
   "services": {
     "eyebrow": "Five business lines",
@@ -136,11 +139,18 @@
         }
       },
       "financingNote": "The financing simulator will be available once current rates and terms are confirmed. In the meantime, we prepare a tailored projection for you.",
-      "nextLine": "Next line"
+      "nextLine": "Next line",
+      "kicker": "Catalog",
+      "manifesto": "Each line can be hired on its own, but they perform better together: one visit, one assessment and a single proposal."
     },
     "soluciones": {
       "title": "Solutions for every industry",
-      "description": "Four verticals, one engineering approach: size the solution to real consumption and finance it with the savings it generates."
+      "description": "Four verticals, one engineering approach: size the solution to real consumption and finance it with the savings it generates.",
+      "kicker": "Solutions",
+      "verticalsKicker": "By size",
+      "verticalsTitle": "From homes to plants.",
+      "sectorsKicker": "By industry",
+      "sectorsTitle": "How it applies to your sector."
     },
     "nosotros": {
       "title": "One point of accountability, from the CFE bill to commissioning.",
@@ -170,7 +180,11 @@
           "role": "Business Development Director",
           "initials": "JM"
         }
-      ]
+      ],
+      "kicker": "About us",
+      "storyKicker": "Story",
+      "certKicker": "Certifications",
+      "teamKicker": "Team"
     },
     "casosDeExito": {
       "title": "Installed projects.",
@@ -182,7 +196,9 @@
         "Measured monthly savings.",
         "Actual payback."
       ],
-      "closeText": "Until then, we run the same numbers on your own bill."
+      "closeText": "Until then, we run the same numbers on your own bill.",
+      "kicker": "Case studies",
+      "pendingLabel": "Pending authorization"
     },
     "blog": {
       "title": "Blog",
@@ -190,7 +206,8 @@
       "empty": "No articles published yet.",
       "latest": "More articles",
       "demoNotice": "Sample articles, under editorial review.",
-      "demoTag": "Sample"
+      "demoTag": "Sample",
+      "kicker": "Blog"
     },
     "contacto": {
       "title": "Send us your CFE bill.",
@@ -199,7 +216,10 @@
       "emailLabel": "Email",
       "officesLabel": "Offices",
       "offices": "Polanco, Mexico City",
-      "logistics": "Logistics hub: Guadalajara, Jalisco"
+      "logistics": "Logistics hub: Guadalajara, Jalisco",
+      "kicker": "Free assessment",
+      "formKicker": "Form",
+      "directKicker": "Direct contact"
     },
     "gracias": {
       "title": "Thanks for reaching out",
@@ -278,7 +298,8 @@
             "body": "You can block or delete cookies from your browser settings. Some features may stop working correctly."
           }
         ]
-      }
+      },
+      "kicker": "Legal"
     }
   },
   "contact": {
@@ -380,5 +401,530 @@
     ],
     "finalTitle": "Send us your CFE bill.",
     "finalText": "We tell you what makes sense before proposing a single piece of equipment. The assessment is free."
+  },
+  "home": {
+    "kicker": "End-to-end industrial integration",
+    "hook": "Your whole plant, one point of accountability.",
+    "sub": "Energy, fleets, financing, construction and tax strategy: engineering, supply and payment terms in a single proposal.",
+    "manifesto": {
+      "kicker": "Why we exist",
+      "text": "Where an installer sells equipment, a bank sells credit and a tax firm sells the deduction, we deliver all three in a single proposal."
+    },
+    "feature": {
+      "kicker": "How we work",
+      "title": "One technical and economic proposal.",
+      "text": "Investment, monthly savings, payback, payment terms and tax treatment in one document, signed by the team that designs, installs and maintains it. No juggling three vendors or comparing three quotes that never talk to each other.",
+      "chips": [
+        "Free assessment",
+        "Engineered to your load curve",
+        "Certified technology",
+        "Tailored payment terms",
+        "Up to 100% deductible",
+        "Commissioning included"
+      ],
+      "cta": "See how we work"
+    },
+    "pains": {
+      "kicker": "What we find",
+      "title": "Your CFE bill already holds the diagnosis.",
+      "text": "What costs a plant the most is rarely the equipment: it is what gets paid every month without anyone reviewing it.",
+      "cta": "See the five lines",
+      "prev": "Previous",
+      "next": "Next",
+      "items": [
+        {
+          "icon": "lightning",
+          "title": "Demand peaks",
+          "text": "On the GDMTH tariff, peak-hour maximum demand weighs on the whole month's bill. A BESS shaves it."
+        },
+        {
+          "icon": "gauge",
+          "title": "Power factor",
+          "text": "Below 90%, CFE adds a surcharge. We spot it on your bill and tell you how to correct it."
+        },
+        {
+          "icon": "lightningSlash",
+          "title": "Outages",
+          "text": "Every blackout stops the line. A behind-the-meter BESS backs up your operation until the grid returns."
+        },
+        {
+          "icon": "van",
+          "title": "Gasoline fleet",
+          "text": "At 3,000 km a month, an electric van saves about MXN 75,192 a year against a gasoline one."
+        },
+        {
+          "icon": "coins",
+          "title": "Stalled investment",
+          "text": "The project stalls in committee over upfront cost. Leasing, credit or a PPA put the savings to work paying the installment."
+        },
+        {
+          "icon": "receipt",
+          "title": "Unused deduction",
+          "text": "Renewable generation equipment is up to 100% deductible in year one (LISR art. 34-XIII) if it runs for at least 5 years."
+        },
+        {
+          "icon": "thermometer",
+          "title": "Overheated buildings",
+          "text": "Uninsulated roofs, leaks and corrosion cost you in cooling, maintenance and downtime."
+        }
+      ]
+    },
+    "pillars": {
+      "kicker": "Technical partner",
+      "title": "Your technical partner for energy and industrial infrastructure.",
+      "text": "Every project is handled as an engineering operation, not an equipment sale: measured first, sized with data and delivered commissioned.",
+      "items": [
+        {
+          "title": "Engineering",
+          "text": "We size from your bill and your load curve, not from a catalog. The proposal includes IRR, NPV and payback period."
+        },
+        {
+          "title": "Supply",
+          "text": "A network of manufacturers selected and coordinated as one team, with UL, KEMA, ANSI, IEC and NOM-001-SEDE certified technology."
+        },
+        {
+          "title": "Financing",
+          "text": "Cash, 2 to 6 year leasing, credit or a 10 to 15 year PPA: we choose the terms under which the savings cover the installment."
+        }
+      ]
+    },
+    "lines": {
+      "kicker": "Five lines",
+      "title": "Five lines, one project.",
+      "text": "They are quoted together because in your plant they touch: the roof that carries the panels, the charger that uses the BESS energy, the deduction that changes the payback.",
+      "cta": "See the line"
+    },
+    "steps": {
+      "kicker": "Process",
+      "title": "From the CFE bill to commissioning.",
+      "label": "Step"
+    },
+    "figures": {
+      "kicker": "Models",
+      "title": "Numbers from our models."
+    },
+    "sectors": {
+      "kicker": "Sectors",
+      "title": "Built for plants that cannot stop.",
+      "text": "The same engineering, adjusted to how each industry uses energy.",
+      "cta": "See solutions",
+      "appliesLabel": "What applies"
+    },
+    "close": {
+      "title": "Not sure whether your bill qualifies?",
+      "text": "Send us your latest CFE bill. We tell you what makes sense before proposing a single piece of equipment, and the assessment is free."
+    },
+    "about": {
+      "kicker": "Who we are",
+      "title": "One accountable partner.",
+      "lead": "The Blvck Stone was founded to solve a recurring problem: the technology existed, but it arrived without local engineering, without support and without a financial structure that made it viable.",
+      "text": "So we integrate all three and answer for the whole project, from assessment to operation.",
+      "cta": "Meet the team"
+    },
+    "contact": {
+      "kicker": "Direct contact",
+      "title": "Talk to the people who will visit your plant.",
+      "text": "Call or write to us directly. We reply within 48 business hours with a first proposal.",
+      "emailLabel": "Email"
+    }
+  },
+  "sectors": [
+    {
+      "icon": "factory",
+      "title": "Manufacturing and automotive",
+      "text": "Continuous shifts and high peak demand: BESS to shave peaks, solar on the roof, anti-corrosion coatings for structure and equipment.",
+      "lines": [
+        "Energy",
+        "Construction",
+        "Tax"
+      ],
+      "image": "linea-robotica"
+    },
+    {
+      "icon": "bowlFood",
+      "title": "Food and beverage",
+      "text": "Cold chain and processes that cannot tolerate outages: BESS backup, solar for self-consumption, food-grade thermal coating for roofs and cold rooms.",
+      "lines": [
+        "Energy",
+        "Construction"
+      ],
+      "image": "linea-alimentos"
+    },
+    {
+      "icon": "warehouse",
+      "title": "Logistics and warehousing",
+      "text": "Large roofs to generate and yards to charge: electric vans, AC and DC chargers, pavement protection and tensioned membrane buildings.",
+      "lines": [
+        "Fleets",
+        "Energy",
+        "Construction"
+      ],
+      "image": "almacen-oscuro"
+    },
+    {
+      "icon": "storefront",
+      "title": "Retail and commerce",
+      "text": "Cooling and lighting at peak hours: solar with storage, charging stations for customers and LEED or EDGE certification for the building.",
+      "lines": [
+        "Energy",
+        "Fleets",
+        "Construction"
+      ],
+      "image": "solar-techo-industrial"
+    },
+    {
+      "icon": "plant",
+      "title": "Agribusiness",
+      "text": "Pumping, cold and drying far from a strong grid: hybrid or off-grid systems, financing for productive projects and commodity and fuel hedges.",
+      "lines": [
+        "Energy",
+        "Financing"
+      ],
+      "image": "silos"
+    },
+    {
+      "icon": "buildings",
+      "title": "Industrial parks and developers",
+      "text": "New buildings ready to operate: metal roofing or tensioned membrane, solar from the design stage, real-estate-backed bridge loans and sustainable certification.",
+      "lines": [
+        "Construction",
+        "Financing",
+        "Energy"
+      ],
+      "image": "nave-construccion"
+    }
+  ],
+  "lines": {
+    "labels": {
+      "line": "Line",
+      "of": "of",
+      "solves": "What it solves",
+      "figures": "By the numbers",
+      "services": "Services in this line",
+      "faq": "Frequently asked questions",
+      "next": "Next line",
+      "specs": "Specifications",
+      "count": "services"
+    },
+    "energia-limpia": {
+      "short": "Energy",
+      "hook": "Energy that is measured before it is installed.",
+      "sub": "Solar PV, behind-the-meter BESS and utility-scale inverters, sized to your load curve and commissioned by us.",
+      "manifesto": "We do not sell panels by the kilowatt. We read your bill, measure your load curve and size the generation and storage that actually lower your bill.",
+      "pains": [
+        {
+          "icon": "lightning",
+          "title": "Demand charges",
+          "text": "Peak-hour spikes that raise the whole month."
+        },
+        {
+          "icon": "gauge",
+          "title": "Power factor",
+          "text": "CFE surcharges when it drops below 90%."
+        },
+        {
+          "icon": "lightningSlash",
+          "title": "Grid outages",
+          "text": "Line stops from blackouts and voltage dips."
+        },
+        {
+          "icon": "clockCountdown",
+          "title": "Peak consumption",
+          "text": "Load that could move to off-peak hours and does not."
+        }
+      ],
+      "figures": [
+        {
+          "value": "25 to 40%",
+          "text": "potential savings on your bill with storage.",
+          "basis": "Peak demand shaving and load shifting to off-peak hours with lithium iron phosphate (LFP) BESS."
+        },
+        {
+          "value": "7,000+",
+          "text": "cycles of LFP battery life.",
+          "basis": "Commercial and industrial BESS from 261 to 418 kWh, over 90% round-trip efficiency, IEC 62619 and UL 9540A safety."
+        },
+        {
+          "value": "10 years",
+          "text": "of inverter warranty.",
+          "basis": "UL, KEMA, ANSI, IEC and NOM-001-SEDE certified technology. Remote commissioning included."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do I need a CRE permit to install a BESS?",
+          "a": "When storage is for self-consumption, behind the meter, it does not need a CRE generation permit. If the project includes solar generation, we handle the interconnection contract with CFE."
+        },
+        {
+          "q": "Which tariffs do you review in the assessment?",
+          "a": "GDMTH, GDMTO, GDBT, PDBT, DIST, DIT and residential. We look for demand charges, power-factor penalties below 90% and billing errors."
+        },
+        {
+          "q": "Grid-tied, off-grid or hybrid?",
+          "a": "It depends on your operation. Grid-tied uses the grid and CFE schemes (net metering, net billing or total sale); off-grid and hybrid fit where the grid is weak or backup is critical."
+        },
+        {
+          "q": "What happens after installation?",
+          "a": "Remote commissioning included, 24/7 EMS monitoring and incidents resolved in under 48 hours. Inverter warranty is 10 years and BESS warranty is 5 to 10 years."
+        },
+        {
+          "q": "How long does it take to pay back?",
+          "a": "It depends on your tariff, load curve and payment terms. The technical and economic proposal includes your case's model with IRR, NPV and payback period; we do not quote a generic number."
+        }
+      ]
+    },
+    "electromovilidad": {
+      "short": "Fleets",
+      "hook": "Your fleet, charged with your own energy.",
+      "sub": "Electric cargo vans, AC and DC charging infrastructure, charging stations as a business and the maintenance that keeps the fleet on the road.",
+      "manifesto": "Electrifying a fleet is not buying vehicles: it is sizing the charging, the yard, the service connection and the maintenance so the route never stops.",
+      "pains": [
+        {
+          "icon": "van",
+          "title": "Fuel",
+          "text": "A cost that grows with every kilometer and every price hike."
+        },
+        {
+          "icon": "wrench",
+          "title": "Workshop time",
+          "text": "Combustion units with more parts that fail and more hours off the road."
+        },
+        {
+          "icon": "chargingStation",
+          "title": "Improvised charging",
+          "text": "Unsized chargers that overload the service connection."
+        }
+      ],
+      "figures": [
+        {
+          "value": "MXN 75,192",
+          "text": "saved per year per electric van against gasoline.",
+          "basis": "3,000 km per month; 24.9 kWh per 100 km at MXN 3.50 per kWh against 8 km per liter at MXN 23.68. Average prices, May 2025."
+        },
+        {
+          "value": "74%",
+          "text": "estimated IRR for a 480 kW charging station.",
+          "basis": "Preliminary model on the 2025 GDMTH tariff, turnkey investment of MXN 4,320,000 including transformer, selling at MXN 7.8 per kWh and 3.5 hours of use per day."
+        },
+        {
+          "value": "30 min",
+          "text": "to charge from 20 to 80% on DC.",
+          "basis": "3.5 t electric cargo van with 105 to 150 kW DC fast charging and 49 to 106 kWh batteries."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Which vehicles do you offer?",
+          "a": "Electric cargo vans in two sizes: a compact city van with 1.5 t payload and a 3.5 t gross weight van with 6.95 to 13 m³ of cargo volume. The proposal compares their cost per kilometer against your current fleet."
+        },
+        {
+          "q": "AC or DC chargers?",
+          "a": "AC to charge overnight in your yard; DC for fast top-ups between shifts. We size both against your service connection, with installation, remote commissioning and local support."
+        },
+        {
+          "q": "Can I sell charging to third parties?",
+          "a": "Yes. We evaluate and build the DC station as an investment, with a financial model on the GDMTH tariff, selling price per kWh and hours of use, delivered turnkey with transformer included."
+        },
+        {
+          "q": "Who maintains the fleet?",
+          "a": "We offer a preventive-focused workshop and lubricant supply, also for combustion units still running during the transition, with free used-oil analysis."
+        },
+        {
+          "q": "Can it be combined with solar and BESS?",
+          "a": "Yes. Daytime energy is stored and the fleet charges without raising peak-hour demand. We quote it in the same proposal."
+        }
+      ]
+    },
+    "financiamiento": {
+      "short": "Financing",
+      "hook": "Let the savings pay for the investment.",
+      "sub": "Leasing, credit and PPAs for your projects; structured financing, bridge loans and hedges, built around your cash flow.",
+      "manifesto": "A good project that cannot be paid for is not a good project. We structure the payment terms aiming for an installment below the savings it generates.",
+      "pains": [
+        {
+          "icon": "coins",
+          "title": "Upfront cost",
+          "text": "The project stalls in committee over capex."
+        },
+        {
+          "icon": "chartLineUp",
+          "title": "Exchange rate",
+          "text": "Equipment priced in dollars, budgets in pesos."
+        },
+        {
+          "icon": "van",
+          "title": "Volatile fuel",
+          "text": "Diesel and gasoline that move your logistics cost."
+        },
+        {
+          "icon": "bank",
+          "title": "Credit that does not get it",
+          "text": "Banks that cannot assess an energy project."
+        }
+      ],
+      "figures": [
+        {
+          "value": "2 to 6 years",
+          "text": "of off-balance-sheet leasing.",
+          "basis": "Leasing for solar and storage systems."
+        },
+        {
+          "value": "10 to 15 years",
+          "text": "of PPA contract: you only pay for the energy generated.",
+          "basis": "Power purchase agreement on the system installed at your plant."
+        },
+        {
+          "value": "100%",
+          "text": "of the investment deductible when you buy on credit.",
+          "basis": "Immediate deduction under LISR art. 34, section XIII, if the equipment runs for at least 5 years."
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the difference between leasing, credit and a PPA?",
+          "a": "Leasing: 2 to 6 years and off balance sheet. Credit: you own the equipment and can deduct 100% of the investment. PPA: 10 to 15 years, no investment, you only pay for the energy the system generates."
+        },
+        {
+          "q": "What do you need for structured financing?",
+          "a": "For companies and self-employed business owners: real-estate collateral with deed, property tax and a recent appraisal; two years of financial statements and tax returns; and an executive summary with the cash flow and requested amount."
+        },
+        {
+          "q": "What can a financial hedge cover?",
+          "a": "Exchange rate, interest rate on variable debt and commodity prices such as grains, oil, metals and energy, through futures and options on the Chicago CME."
+        },
+        {
+          "q": "How does the fuel price hedge work?",
+          "a": "For gas stations, LPG distributors and carriers: a hedge that fixes fuel cost on international markets. The fee is a percentage of the profit the hedge generates."
+        },
+        {
+          "q": "Is there a rate simulator?",
+          "a": "We will publish it once current rates and terms are confirmed. Meanwhile, we prepare a tailored model with your proposal."
+        }
+      ]
+    },
+    "construccion": {
+      "short": "Construction",
+      "hook": "The building that holds everything else.",
+      "sub": "Metal roofing, membrane buildings, coatings, pavements, rail projects and sustainable certification for plants, warehouses and developments.",
+      "manifesto": "The roof that carries the panels, the floor that bears the forklift and the coating that stops corrosion are part of the same project.",
+      "pains": [
+        {
+          "icon": "thermometer",
+          "title": "Indoor heat",
+          "text": "Uninsulated roofs that drive cooling costs up."
+        },
+        {
+          "icon": "warehouse",
+          "title": "Leaks",
+          "text": "Sheets and joints that let water in over production."
+        },
+        {
+          "icon": "shieldCheck",
+          "title": "Corrosion",
+          "text": "Structure, piping and equipment left unprotected."
+        },
+        {
+          "icon": "hardHat",
+          "title": "Floors and yards",
+          "text": "Pavements worn down by heavy traffic."
+        }
+      ],
+      "figures": [
+        {
+          "value": "185 m²",
+          "text": "of tensioned membrane building erected per day.",
+          "basis": "Extruded aluminum structure, no foundation for spans up to 49 m wide and insulation up to R-30."
+        },
+        {
+          "value": "92%",
+          "text": "UV reflection from the thermal coating.",
+          "basis": "Water-based ceramic coating, NSF R2 food grade, no sandblasting. Up to 5 additional years of roof life."
+        },
+        {
+          "value": "30%",
+          "text": "less energy and water, at minimum, with LEED certification.",
+          "basis": "LEED: at least 40 points. EDGE: 20% less water, energy and embodied energy in materials."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can you re-roof over the existing roof?",
+          "a": "Yes. We install new metal roofing or over the existing one, with structural steelwork included, DC-3 certified crews for work at height, cutting and welding, and bonded work."
+        },
+        {
+          "q": "What is the advantage of a tensioned membrane building?",
+          "a": "It ships from inventory in a fraction of the time of a traditional building, needs no foundation for spans up to 49 m and can be relocated or rented short term."
+        },
+        {
+          "q": "Which coatings do you apply?",
+          "a": "Anti-corrosion up to 320 °C, thermal insulation for equipment and boilers up to 800 °C, fireproof against direct flame, anti-slip and sealing primer. All water-based and VOC-free."
+        },
+        {
+          "q": "Do you guide LEED or EDGE certification?",
+          "a": "Yes, for the plant or building, to cut energy and water use, meet ESG goals and raise property value. Also ARC and WELL."
+        },
+        {
+          "q": "Do you build rail projects?",
+          "a": "Yes, for the last mile: demand study, design and construction of terminals and spurs, operation, rolling stock and certified crew training."
+        }
+      ]
+    },
+    "estrategia-fiscal": {
+      "short": "Tax",
+      "hook": "The deduction is engineering too.",
+      "sub": "Immediate deduction of energy investments, productivity program, payroll and union services, with legal basis and traceability.",
+      "manifesto": "The same project costs differently depending on how it is deducted. We structure investment, productivity and payroll with legal basis, substance and a receipt for every payment.",
+      "pains": [
+        {
+          "icon": "receipt",
+          "title": "Unused deduction",
+          "text": "Energy investments depreciated slowly when they could be deducted in full."
+        },
+        {
+          "icon": "scales",
+          "title": "Social cost",
+          "text": "Contributions and benefits that weigh without improving retention."
+        },
+        {
+          "icon": "fileText",
+          "title": "Scattered payroll",
+          "text": "Stamping and compliance spread across too many hands."
+        }
+      ],
+      "figures": [
+        {
+          "value": "100%",
+          "text": "deductible in the first fiscal year.",
+          "basis": "LISR art. 34, section XIII: machinery and equipment for renewable energy generation."
+        },
+        {
+          "value": "5 years",
+          "text": "of minimum equipment operation to keep the deduction.",
+          "basis": "You can choose a lower rate to manage your profit coefficient."
+        }
+      ],
+      "faq": [
+        {
+          "q": "What can be deducted at 100%?",
+          "a": "Machinery and equipment for renewable generation, under LISR art. 34, section XIII, as long as it runs for at least 5 years. Peripheral investments are deducted as part of the asset and advance payments in the year they are paid."
+        },
+        {
+          "q": "Should I deduct everything in one year?",
+          "a": "Not always. You can choose a lower rate to manage your profit coefficient; we set it with your tax team in the proposal."
+        },
+        {
+          "q": "What is the productivity program?",
+          "a": "A program agreed in the collective bargaining agreement that gives your staff productivity-linked benefits, managed by a joint committee set up as a non-profit, with KPIs, a results report and CFDI for every payment."
+        },
+        {
+          "q": "Do you run payroll?",
+          "a": "Yes: payroll administration and processing with CFDI stamping, on-site implant staff and corporate administrative and financial services."
+        },
+        {
+          "q": "What do the union services cover?",
+          "a": "Consulting and implementation to legitimize collective agreements and obtain the majority representation certificate, with nationwide union representation."
+        }
+      ]
+    }
   }
 }

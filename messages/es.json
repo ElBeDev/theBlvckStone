@@ -34,7 +34,10 @@
     "terminos": "Términos de servicio",
     "cookies": "Cookies",
     "offices": "Polanco, CDMX. Centro logístico en Guadalajara, Jalisco.",
-    "rights": "Todos los derechos reservados."
+    "rights": "Todos los derechos reservados.",
+    "callUs": "Llámanos",
+    "writeUs": "Escríbenos",
+    "menuTitle": "Navegación"
   },
   "services": {
     "eyebrow": "Cinco líneas de negocio",
@@ -136,11 +139,18 @@
         }
       },
       "financingNote": "El simulador de financiamiento estará disponible cuando se confirmen las tasas y plazos vigentes. Mientras tanto, te preparamos una corrida a la medida.",
-      "nextLine": "Siguiente línea"
+      "nextLine": "Siguiente línea",
+      "kicker": "Catálogo",
+      "manifesto": "Cada línea se puede contratar sola, pero rinden más juntas: la misma visita, el mismo diagnóstico y una sola propuesta."
     },
     "soluciones": {
       "title": "Soluciones para cada industria",
-      "description": "Cuatro verticales, una misma ingeniería: dimensionar la solución al consumo real y financiarla con el ahorro que genera."
+      "description": "Cuatro verticales, una misma ingeniería: dimensionar la solución al consumo real y financiarla con el ahorro que genera.",
+      "kicker": "Soluciones",
+      "verticalsKicker": "Por tamaño",
+      "verticalsTitle": "Del hogar a la planta.",
+      "sectorsKicker": "Por industria",
+      "sectorsTitle": "Cómo aplica en tu sector."
     },
     "nosotros": {
       "title": "Un solo responsable, del recibo de CFE al comisionamiento.",
@@ -170,7 +180,11 @@
           "role": "Business Development Director",
           "initials": "JM"
         }
-      ]
+      ],
+      "kicker": "Nosotros",
+      "storyKicker": "Historia",
+      "certKicker": "Certificaciones",
+      "teamKicker": "Equipo"
     },
     "casosDeExito": {
       "title": "Proyectos instalados.",
@@ -182,7 +196,9 @@
         "Ahorro mensual medido.",
         "Retorno real."
       ],
-      "closeText": "Mientras tanto, te hacemos esa misma cuenta con tu propio recibo."
+      "closeText": "Mientras tanto, te hacemos esa misma cuenta con tu propio recibo.",
+      "kicker": "Casos de éxito",
+      "pendingLabel": "Pendiente de autorización"
     },
     "blog": {
       "title": "Blog",
@@ -190,7 +206,8 @@
       "empty": "Aún no hay artículos publicados.",
       "latest": "Más artículos",
       "demoNotice": "Artículos de ejemplo, en revisión editorial.",
-      "demoTag": "Ejemplo"
+      "demoTag": "Ejemplo",
+      "kicker": "Blog"
     },
     "contacto": {
       "title": "Manda tu recibo de CFE.",
@@ -199,7 +216,10 @@
       "emailLabel": "Email",
       "officesLabel": "Oficinas",
       "offices": "Polanco, CDMX",
-      "logistics": "Centro logístico: Guadalajara, Jalisco"
+      "logistics": "Centro logístico: Guadalajara, Jalisco",
+      "kicker": "Evaluación sin costo",
+      "formKicker": "Formulario",
+      "directKicker": "Contacto directo"
     },
     "gracias": {
       "title": "Gracias por contactarnos",
@@ -278,7 +298,8 @@
             "body": "Puedes bloquear o eliminar cookies desde la configuración de tu navegador. Algunas funciones podrían dejar de operar correctamente."
           }
         ]
-      }
+      },
+      "kicker": "Legal"
     }
   },
   "contact": {
@@ -380,5 +401,530 @@
     ],
     "finalTitle": "Manda tu recibo de CFE.",
     "finalText": "Te decimos qué conviene antes de proponer un solo equipo. El diagnóstico no cuesta."
+  },
+  "home": {
+    "kicker": "Integración industrial de punta a punta",
+    "hook": "Toda tu planta, un solo responsable.",
+    "sub": "Energía, flotas, financiamiento, construcción y estrategia fiscal: ingeniería, suministro y forma de pago en una sola propuesta.",
+    "manifesto": {
+      "kicker": "Por qué existimos",
+      "text": "Donde un instalador vende equipo, un banco vende crédito y un despacho vende la deducción, nosotros entregamos las tres cosas en una sola propuesta."
+    },
+    "feature": {
+      "kicker": "Cómo trabajamos",
+      "title": "Una sola propuesta técnico-económica.",
+      "text": "Inversión, ahorro mensual, retorno, forma de pago y tratamiento fiscal en un mismo documento, firmado por quien diseña, instala y da mantenimiento. Sin coordinar a tres proveedores ni comparar tres cotizaciones que no hablan entre sí.",
+      "chips": [
+        "Diagnóstico sin costo",
+        "Ingeniería a tu curva de carga",
+        "Tecnología certificada",
+        "Forma de pago a la medida",
+        "Hasta 100% deducible",
+        "Comisionamiento incluido"
+      ],
+      "cta": "Ver cómo trabajamos"
+    },
+    "pains": {
+      "kicker": "Lo que encontramos",
+      "title": "Tu recibo de CFE ya trae el diagnóstico.",
+      "text": "Lo que más cuesta en una planta casi nunca es el equipo: es lo que se paga cada mes sin que nadie lo revise.",
+      "cta": "Ver las cinco líneas",
+      "prev": "Anterior",
+      "next": "Siguiente",
+      "items": [
+        {
+          "icon": "lightning",
+          "title": "Picos de demanda",
+          "text": "En tarifa GDMTH, la demanda máxima en horario punta pesa en la factura de todo el mes. Un BESS la recorta."
+        },
+        {
+          "icon": "gauge",
+          "title": "Factor de potencia",
+          "text": "Por debajo de 90%, CFE aplica un cargo adicional. Lo detectamos en tu recibo y te decimos cómo corregirlo."
+        },
+        {
+          "icon": "lightningSlash",
+          "title": "Cortes de energía",
+          "text": "Cada apagón detiene la línea. Un BESS detrás del medidor respalda tu operación mientras vuelve la red."
+        },
+        {
+          "icon": "van",
+          "title": "Flota a gasolina",
+          "text": "Con 3,000 km al mes, una van eléctrica ahorra cerca de $75,192 al año frente a una de gasolina."
+        },
+        {
+          "icon": "coins",
+          "title": "Inversión detenida",
+          "text": "El proyecto se queda en comité por el desembolso inicial. Arrendamiento, crédito o PPA ponen el ahorro a pagar la cuota."
+        },
+        {
+          "icon": "receipt",
+          "title": "Deducción sin aprovechar",
+          "text": "El equipo de generación renovable es deducible hasta 100% el primer año (LISR art. 34-XIII) si opera al menos 5 años."
+        },
+        {
+          "icon": "thermometer",
+          "title": "Naves que se calientan",
+          "text": "Cubiertas sin aislamiento, filtraciones y corrosión cuestan en clima, en mantenimiento y en paros."
+        }
+      ]
+    },
+    "pillars": {
+      "kicker": "Socio técnico",
+      "title": "Tu socio técnico para energía e infraestructura industrial.",
+      "text": "Cada proyecto se trata como una operación de ingeniería, no como la venta de un equipo: se mide antes, se dimensiona con datos y se entrega comisionado.",
+      "items": [
+        {
+          "title": "Ingeniería",
+          "text": "Dimensionamos a partir de tu recibo y tu curva de carga, no de un catálogo. La propuesta trae TIR, VPN y periodo de recuperación."
+        },
+        {
+          "title": "Suministro",
+          "text": "Una red de fabricantes seleccionada y coordinada como un solo equipo, con tecnología certificada UL, KEMA, ANSI, IEC y NOM-001-SEDE."
+        },
+        {
+          "title": "Financiamiento",
+          "text": "Contado, arrendamiento de 2 a 6 años, crédito o PPA de 10 a 15 años: elegimos la forma de pago con la que el ahorro cubre la cuota."
+        }
+      ]
+    },
+    "lines": {
+      "kicker": "Cinco líneas",
+      "title": "Cinco líneas, un mismo proyecto.",
+      "text": "Se cotizan juntas porque en tu planta se tocan: la cubierta que recibe los paneles, el cargador que usa la energía del BESS, la deducción que cambia el retorno.",
+      "cta": "Ver la línea"
+    },
+    "steps": {
+      "kicker": "Proceso",
+      "title": "Del recibo de CFE al comisionamiento.",
+      "label": "Paso"
+    },
+    "figures": {
+      "kicker": "Corridas",
+      "title": "Números de nuestras corridas."
+    },
+    "sectors": {
+      "kicker": "Sectores",
+      "title": "Hecho para plantas que no pueden parar.",
+      "text": "La misma ingeniería, ajustada a cómo consume cada industria.",
+      "cta": "Ver soluciones",
+      "appliesLabel": "Qué aplica"
+    },
+    "close": {
+      "title": "¿No sabes si tu recibo califica?",
+      "text": "Mándanos tu último recibo de CFE. Te decimos qué conviene antes de proponer un solo equipo, y el diagnóstico no cuesta."
+    },
+    "about": {
+      "kicker": "Quiénes somos",
+      "title": "Un solo responsable frente a ti.",
+      "lead": "The Blvck Stone nació para resolver un problema que se repetía: la tecnología existía, pero llegaba sin ingeniería local, sin soporte y sin una estructura financiera que la hiciera viable.",
+      "text": "Por eso integramos las tres piezas y respondemos por el proyecto completo, del diagnóstico a la operación.",
+      "cta": "Conocer al equipo"
+    },
+    "contact": {
+      "kicker": "Contacto directo",
+      "title": "Habla con quien va a visitar tu planta.",
+      "text": "Llámanos o escríbenos directamente. Respondemos en menos de 48 horas hábiles con una primera propuesta.",
+      "emailLabel": "Correo"
+    }
+  },
+  "sectors": [
+    {
+      "icon": "factory",
+      "title": "Manufactura y automotriz",
+      "text": "Turnos continuos y demanda alta en punta: BESS para recortar picos, solar sobre la cubierta, recubrimientos anticorrosivos para estructura y equipo.",
+      "lines": [
+        "Energía",
+        "Construcción",
+        "Fiscal"
+      ],
+      "image": "linea-robotica"
+    },
+    {
+      "icon": "bowlFood",
+      "title": "Alimentos y bebidas",
+      "text": "Frío y procesos que no toleran cortes: respaldo con BESS, solar para autoconsumo, recubrimiento térmico de grado alimenticio en techos y cámaras frías.",
+      "lines": [
+        "Energía",
+        "Construcción"
+      ],
+      "image": "linea-alimentos"
+    },
+    {
+      "icon": "warehouse",
+      "title": "Logística y almacenes",
+      "text": "Cubiertas grandes para generar y patios para cargar: vans eléctricas, cargadores AC y DC, protección de pavimentos y naves de membrana tensada.",
+      "lines": [
+        "Flotas",
+        "Energía",
+        "Construcción"
+      ],
+      "image": "almacen-oscuro"
+    },
+    {
+      "icon": "storefront",
+      "title": "Comercio y retail",
+      "text": "Clima y alumbrado en horario punta: solar con almacenamiento, estaciones de carga para clientes y certificación LEED o EDGE del inmueble.",
+      "lines": [
+        "Energía",
+        "Flotas",
+        "Construcción"
+      ],
+      "image": "solar-techo-industrial"
+    },
+    {
+      "icon": "plant",
+      "title": "Agroindustria",
+      "text": "Bombeo, frío y secado lejos de una red fuerte: sistemas híbridos o aislados, financiamiento para proyectos productivos y coberturas de commodities y combustible.",
+      "lines": [
+        "Energía",
+        "Financiamiento"
+      ],
+      "image": "silos"
+    },
+    {
+      "icon": "buildings",
+      "title": "Parques industriales y desarrolladores",
+      "text": "Naves nuevas listas para operar: cubierta metálica o membrana tensada, solar desde el diseño, créditos puente con garantía inmobiliaria y certificación sustentable.",
+      "lines": [
+        "Construcción",
+        "Financiamiento",
+        "Energía"
+      ],
+      "image": "nave-construccion"
+    }
+  ],
+  "lines": {
+    "labels": {
+      "line": "Línea",
+      "of": "de",
+      "solves": "Qué resuelve",
+      "figures": "En números",
+      "services": "Servicios de la línea",
+      "faq": "Preguntas frecuentes",
+      "next": "Siguiente línea",
+      "specs": "Especificaciones",
+      "count": "servicios"
+    },
+    "energia-limpia": {
+      "short": "Energía",
+      "hook": "Energía que se mide antes de instalarse.",
+      "sub": "Solar fotovoltaico, almacenamiento BESS detrás del medidor e inversores utility-scale, dimensionados a tu curva de carga y comisionados por nosotros.",
+      "manifesto": "No vendemos paneles por kilowatt. Leemos tu recibo, medimos tu curva de carga y dimensionamos la generación y el almacenamiento que de verdad bajan tu factura.",
+      "pains": [
+        {
+          "icon": "lightning",
+          "title": "Cargos por demanda",
+          "text": "Picos en horario punta que encarecen el mes completo."
+        },
+        {
+          "icon": "gauge",
+          "title": "Factor de potencia",
+          "text": "Cargos adicionales de CFE cuando baja de 90%."
+        },
+        {
+          "icon": "lightningSlash",
+          "title": "Cortes de red",
+          "text": "Paros de línea por apagones y caídas de tensión."
+        },
+        {
+          "icon": "clockCountdown",
+          "title": "Consumo en punta",
+          "text": "Carga que podría moverse a horario base y no se mueve."
+        }
+      ],
+      "figures": [
+        {
+          "value": "25 a 40%",
+          "text": "de ahorro potencial en la factura con almacenamiento.",
+          "basis": "Recorte de demanda en punta y traslado de consumo a horario base con BESS de litio ferrofosfato (LFP)."
+        },
+        {
+          "value": "7,000+",
+          "text": "ciclos de vida de las baterías LFP.",
+          "basis": "BESS comercial e industrial de 261 a 418 kWh, eficiencia de ida y vuelta mayor a 90%, seguridad IEC 62619 y UL 9540A."
+        },
+        {
+          "value": "10 años",
+          "text": "de garantía en inversores.",
+          "basis": "Tecnología certificada UL, KEMA, ANSI, IEC y NOM-001-SEDE. Comisionamiento remoto incluido."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Necesito permiso de la CRE para instalar un BESS?",
+          "a": "Cuando el almacenamiento es para autoconsumo, detrás del medidor, no requiere permiso de generación de la CRE. Si el proyecto incluye generación solar, gestionamos el contrato de interconexión con CFE."
+        },
+        {
+          "q": "¿Qué tarifas revisan en el diagnóstico?",
+          "a": "GDMTH, GDMTO, GDBT, PDBT, DIST, DIT y residenciales. Buscamos cargos por demanda, penalizaciones por factor de potencia debajo de 90% y errores de facturación."
+        },
+        {
+          "q": "¿Interconectado, aislado o híbrido?",
+          "a": "Depende de tu operación. Interconectado aprovecha la red y los esquemas de CFE (medición neta, facturación neta o venta total); aislado e híbrido sirven donde la red es débil o el respaldo es crítico."
+        },
+        {
+          "q": "¿Qué pasa después de instalar?",
+          "a": "Comisionamiento remoto incluido, monitoreo 24/7 con EMS y resolución de incidencias en menos de 48 horas. La garantía de inversores es de 10 años y la de BESS de 5 a 10 años."
+        },
+        {
+          "q": "¿En cuánto tiempo se paga?",
+          "a": "Depende de tu tarifa, tu curva de carga y la forma de pago. La propuesta técnico-económica trae la corrida de tu caso con TIR, VPN y periodo de recuperación; no damos un número genérico."
+        }
+      ]
+    },
+    "electromovilidad": {
+      "short": "Flotas",
+      "hook": "Tu flota, cargada con tu propia energía.",
+      "sub": "Vans eléctricas de carga, infraestructura AC y DC, estaciones de carga como negocio y el mantenimiento para que la flota siga en ruta.",
+      "manifesto": "Electrificar una flota no es comprar vehículos: es dimensionar la carga, el patio, la acometida y el mantenimiento para que la ruta nunca se detenga.",
+      "pains": [
+        {
+          "icon": "van",
+          "title": "Combustible",
+          "text": "Un gasto que crece con cada kilómetro y cada alza de precio."
+        },
+        {
+          "icon": "wrench",
+          "title": "Taller",
+          "text": "Unidades de combustión con más piezas que fallan y más horas detenidas."
+        },
+        {
+          "icon": "chargingStation",
+          "title": "Carga improvisada",
+          "text": "Cargadores sin dimensionar que saturan la acometida."
+        }
+      ],
+      "figures": [
+        {
+          "value": "$75,192",
+          "text": "de ahorro al año por van eléctrica frente a una de gasolina.",
+          "basis": "3,000 km al mes; 24.9 kWh por 100 km a 3.50 MXN por kWh contra 8 km por litro a 23.68 MXN. Precios promedio de mayo de 2025."
+        },
+        {
+          "value": "74%",
+          "text": "de TIR estimada en una electrolinera de 480 kW.",
+          "basis": "Corrida preliminar con tarifa GDMTH 2025, inversión llave en mano de $4,320,000 MXN con transformador, venta a 7.8 MXN por kWh y 3.5 horas de uso al día."
+        },
+        {
+          "value": "30 min",
+          "text": "para cargar del 20 al 80% en DC.",
+          "basis": "Van eléctrica de carga 3.5 t con carga rápida DC de 105 a 150 kW y baterías de 49 a 106 kWh."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué vehículos manejan?",
+          "a": "Vans eléctricas de carga en dos tamaños: una compacta urbana con 1.5 t de carga útil y una de 3.5 t de peso bruto con 6.95 a 13 m³ de volumen. En la propuesta comparamos su costo por kilómetro contra tu flota actual."
+        },
+        {
+          "q": "¿Cargadores AC o DC?",
+          "a": "AC para cargar de noche en tu patio; DC para recargas rápidas entre turnos. Dimensionamos ambos contra tu acometida, con instalación, comisionamiento remoto y soporte local."
+        },
+        {
+          "q": "¿Puedo vender la carga a terceros?",
+          "a": "Sí. Evaluamos y montamos la estación DC como inversión, con corrida financiera sobre tarifa GDMTH, precio de venta por kWh y horas de uso, y entrega llave en mano con transformador incluido."
+        },
+        {
+          "q": "¿Quién le da mantenimiento a la flota?",
+          "a": "Ofrecemos taller con enfoque preventivo y suministro de lubricantes, también para las unidades de combustión que sigan operando durante la transición, con análisis de aceite usado sin costo."
+        },
+        {
+          "q": "¿Se combina con solar y BESS?",
+          "a": "Sí. La energía del día se almacena y la flota carga sin elevar la demanda en horario punta. Lo cotizamos en la misma propuesta."
+        }
+      ]
+    },
+    "financiamiento": {
+      "short": "Financiamiento",
+      "hook": "Que el ahorro pague la inversión.",
+      "sub": "Arrendamiento, crédito y PPA para tus proyectos; financiamiento estructurado, créditos puente y coberturas, armados alrededor de tu flujo.",
+      "manifesto": "Un buen proyecto que no se puede pagar no es un buen proyecto. Estructuramos la forma de pago buscando que la cuota quede por debajo del ahorro que genera.",
+      "pains": [
+        {
+          "icon": "coins",
+          "title": "Desembolso inicial",
+          "text": "El proyecto se detiene en comité por el capex."
+        },
+        {
+          "icon": "chartLineUp",
+          "title": "Tipo de cambio",
+          "text": "Equipos en dólares y presupuestos en pesos."
+        },
+        {
+          "icon": "van",
+          "title": "Combustible volátil",
+          "text": "Diésel y gasolina que mueven tu costo logístico."
+        },
+        {
+          "icon": "bank",
+          "title": "Crédito que no entiende",
+          "text": "Bancos que no saben evaluar un proyecto de energía."
+        }
+      ],
+      "figures": [
+        {
+          "value": "2 a 6 años",
+          "text": "de plazo en arrendamiento, fuera de balance.",
+          "basis": "Arrendamiento para sistemas solares y de almacenamiento."
+        },
+        {
+          "value": "10 a 15 años",
+          "text": "de contrato en un PPA: pagas solo la energía generada.",
+          "basis": "Contrato de compra de energía sobre el sistema instalado en tu planta."
+        },
+        {
+          "value": "100%",
+          "text": "de la inversión deducible si compras con crédito.",
+          "basis": "Deducción inmediata conforme a LISR art. 34, fracción XIII, si el equipo opera al menos 5 años."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué diferencia hay entre arrendamiento, crédito y PPA?",
+          "a": "Arrendamiento: de 2 a 6 años y fuera de balance. Crédito: el equipo es tuyo y puedes deducir el 100% de la inversión. PPA: de 10 a 15 años, no inviertes y pagas solo por la energía que genera el sistema."
+        },
+        {
+          "q": "¿Qué piden para un financiamiento estructurado?",
+          "a": "Para empresas y personas físicas con actividad empresarial: garantía inmobiliaria con escritura, predial y avalúo reciente; dos años de estados financieros y declaraciones; y un resumen ejecutivo con el flujo y el monto solicitado."
+        },
+        {
+          "q": "¿Qué se puede cubrir con una cobertura financiera?",
+          "a": "Tipo de cambio, tasa de interés de una deuda variable y precio de commodities como granos, petróleo, metales y energía, con futuros y opciones en el CME de Chicago."
+        },
+        {
+          "q": "¿Cómo funciona el blindaje de combustible?",
+          "a": "Para gasolineras, gaseras y transportistas: una cobertura que fija el costo del combustible en mercados internacionales. El honorario es un porcentaje de la utilidad que genera la cobertura."
+        },
+        {
+          "q": "¿Hay un simulador de tasas?",
+          "a": "Lo publicamos cuando se confirmen las tasas y plazos vigentes. Mientras tanto, te preparamos una corrida a la medida con la propuesta."
+        }
+      ]
+    },
+    "construccion": {
+      "short": "Construcción",
+      "hook": "La nave que sostiene todo lo demás.",
+      "sub": "Cubiertas metálicas, naves de membrana, recubrimientos, pavimentos, proyectos ferroviarios y certificación sustentable para plantas, bodegas y desarrollos.",
+      "manifesto": "La cubierta que recibe los paneles, el piso que soporta el montacargas y el recubrimiento que frena la corrosión son parte del mismo proyecto.",
+      "pains": [
+        {
+          "icon": "thermometer",
+          "title": "Calor interior",
+          "text": "Techos sin aislamiento que disparan el consumo de clima."
+        },
+        {
+          "icon": "warehouse",
+          "title": "Filtraciones",
+          "text": "Láminas y uniones que dejan pasar agua sobre producción."
+        },
+        {
+          "icon": "shieldCheck",
+          "title": "Corrosión",
+          "text": "Estructura, tubería y equipos expuestos sin protección."
+        },
+        {
+          "icon": "hardHat",
+          "title": "Pisos y patios",
+          "text": "Pavimentos que se desgastan con el tránsito pesado."
+        }
+      ],
+      "figures": [
+        {
+          "value": "185 m²",
+          "text": "de nave de membrana tensada montados por día.",
+          "basis": "Estructura de aluminio extruido, sin cimentación en claros de hasta 49 m de ancho y aislamiento hasta R-30."
+        },
+        {
+          "value": "92%",
+          "text": "de reflexión UV del recubrimiento térmico.",
+          "basis": "Recubrimiento cerámico base agua, grado alimenticio NSF R2, sin sandblast. Hasta 5 años adicionales de vida para el techo."
+        },
+        {
+          "value": "30%",
+          "text": "menos energía y agua, como mínimo, en una certificación LEED.",
+          "basis": "LEED: mínimo 40 puntos. EDGE: 20% menos agua, energía y energía incorporada en materiales."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Pueden re-techar sobre la cubierta existente?",
+          "a": "Sí. Instalamos cubiertas metálicas nuevas o sobre la existente, con herrería estructural incluida, personal con DC-3 para trabajo en alturas, corte y soldadura, y obra afianzada."
+        },
+        {
+          "q": "¿Qué ventaja tiene una nave de membrana tensada?",
+          "a": "Se entrega de inventario en una fracción del tiempo de una nave tradicional, no requiere cimentación en claros de hasta 49 m y se puede reubicar o rentar a corto plazo."
+        },
+        {
+          "q": "¿Qué recubrimientos aplican?",
+          "a": "Anticorrosivo hasta 320 °C, aislante térmico para equipos y calderas hasta 800 °C, ignífugo contra flama directa, antiderrapante y primario sellador. Todos base agua y sin COV."
+        },
+        {
+          "q": "¿Acompañan una certificación LEED o EDGE?",
+          "a": "Sí, de la nave o el edificio, para reducir consumo de energía y agua, cumplir metas ESG y aumentar el valor del inmueble. También ARC y WELL."
+        },
+        {
+          "q": "¿Hacen proyectos ferroviarios?",
+          "a": "Sí, para la última milla: estudio de demanda, diseño y construcción de terminales y espuelas, operación, equipo tractivo y capacitación certificada de tripulaciones."
+        }
+      ]
+    },
+    "estrategia-fiscal": {
+      "short": "Fiscal",
+      "hook": "La deducción también es ingeniería.",
+      "sub": "Deducción inmediata de inversiones en energía, programa de productividad, nómina y servicios sindicales, con fundamento legal y trazabilidad.",
+      "manifesto": "El mismo proyecto cuesta distinto según cómo se deduce. Estructuramos inversión, productividad y nómina con fundamento legal, materialidad y comprobantes en cada pago.",
+      "pains": [
+        {
+          "icon": "receipt",
+          "title": "Deducción sin usar",
+          "text": "Inversiones en energía que se deprecian lento cuando podían deducirse completas."
+        },
+        {
+          "icon": "scales",
+          "title": "Costo social",
+          "text": "Cuotas y prestaciones que pesan sin mejorar la retención."
+        },
+        {
+          "icon": "fileText",
+          "title": "Nómina dispersa",
+          "text": "Timbrado y cumplimiento repartidos entre varias manos."
+        }
+      ],
+      "figures": [
+        {
+          "value": "100%",
+          "text": "deducible en el primer ejercicio.",
+          "basis": "LISR art. 34, fracción XIII: maquinaria y equipo para generación de energía de fuentes renovables."
+        },
+        {
+          "value": "5 años",
+          "text": "de operación mínima del equipo para conservar la deducción.",
+          "basis": "Puedes elegir un porcentaje menor para cuidar tu coeficiente de utilidad."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué se puede deducir al 100%?",
+          "a": "La maquinaria y equipo para generar energía renovable, conforme a LISR art. 34, fracción XIII, siempre que opere al menos 5 años. Las inversiones periféricas se deducen como parte del activo y los anticipos en el ejercicio en que se pagan."
+        },
+        {
+          "q": "¿Me conviene deducir todo en un año?",
+          "a": "No siempre. Puedes elegir un porcentaje menor para cuidar tu coeficiente de utilidad; lo definimos con tu área fiscal en la propuesta."
+        },
+        {
+          "q": "¿Qué es el programa de productividad?",
+          "a": "Un esquema pactado en el contrato colectivo que da a tus colaboradores apoyos ligados a su productividad, administrado por una comisión mixta constituida como asociación civil, con indicadores, dictamen de resultados y CFDI en cada pago."
+        },
+        {
+          "q": "¿Operan la nómina?",
+          "a": "Sí: administración y maquila de nómina con timbrado de CFDI, personal implant en tu empresa y servicios corporativos administrativos y financieros."
+        },
+        {
+          "q": "¿Qué cubren los servicios sindicales?",
+          "a": "Consultoría e implementación para legitimar contratos colectivos y obtener la constancia de representatividad, con representación sindical a nivel nacional."
+        }
+      ]
+    }
   }
 }

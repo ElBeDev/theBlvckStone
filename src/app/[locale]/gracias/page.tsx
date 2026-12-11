@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Link } from "@/i18n/navigation";
-import { CAPS, fit } from "@/components/void/fit";
+import { Button } from "@/components/v4/Button";
+import { Display } from "@/components/v4/Display";
+import { Kicker } from "@/components/v4/Kicker";
 
 export default async function GraciasPage({
   params,
@@ -9,17 +10,20 @@ export default async function GraciasPage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const [t, tCta] = await Promise.all([getTranslations("pages.gracias"), getTranslations("cta")]);
+  const [t, tCta, tContact] = await Promise.all([
+    getTranslations("pages.gracias"),
+    getTranslations("cta"),
+    getTranslations("pages.contacto"),
+  ]);
 
   return (
-    <section className="mx-auto max-w-7xl px-5 py-32 md:px-8 md:py-44">
-      <h1 data-depth={0} style={fit(t("title"))} className={`v-display fit max-w-[14ch] ${CAPS.page}`}>
-        {t("title")}
-      </h1>
-      <p className="v-body mt-8 max-w-[46ch] text-xl leading-snug text-ink-1 md:text-2xl">{t("description")}</p>
-      <Link href="/" className="mt-12 inline-block text-lg font-bold text-signal">
-        {tCta("backHome")}
-      </Link>
+    <section className="mx-auto flex min-h-[80svh] max-w-7xl flex-col items-center justify-center px-5 pb-24 pt-36 text-center md:px-8">
+      <Kicker className="mb-7">{tContact("kicker")}</Kicker>
+      <Display text={t("title")} as="h1" size="xl" measure={16} className="mx-auto" />
+      <p className="v-body mx-auto mt-8 max-w-[46ch] text-lg text-ink-1 md:text-xl">{t("description")}</p>
+      <div className="mt-12">
+        <Button href="/" label={tCta("backHome")} variant="ghost" />
+      </div>
     </section>
   );
 }

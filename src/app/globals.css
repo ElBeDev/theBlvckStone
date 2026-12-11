@@ -16,16 +16,25 @@
   --color-ivory: #f5f8f7;
   --color-black-base: #0b0f10;
 
-  /* The ground is brand Petróleo, deepening to Negro base at the edges. One
-     ink (ivory) at four brightness steps; what sits further back is dimmer
-     and wider spaced. Amber is the one signal. */
-  --void: var(--color-petrol);
+  /* v4 "Sala de control" (docs/DISENO_V4.md). Ground is Negro base, inset
+     panels are Carbón, every photo is washed in Petróleo. One ink at four
+     steps, amber is the one action, turquoise is the technical accent. */
+  --ground: var(--color-black-base);
+  --panel: var(--color-carbon);
   --ink-0: var(--color-ivory);
   --ink-1: rgb(245 248 247 / 0.74);
   --ink-2: rgb(245 248 247 / 0.5);
   --ink-3: rgb(245 248 247 / 0.3);
+  --rule: rgb(245 248 247 / 0.12);
   --signal: var(--color-amber);
-  --sy: 0;
+  --accent: var(--color-turquoise);
+
+  --gutter: 2.5rem;
+}
+@media (min-width: 768px) {
+  :root {
+    --gutter: 4rem;
+  }
 }
 
 @theme inline {
@@ -40,33 +49,31 @@
   --color-mist: var(--color-mist);
   --color-ivory: var(--color-ivory);
   --color-black-base: var(--color-black-base);
-  --color-void: var(--void);
+  --color-ground: var(--ground);
+  --color-panel: var(--panel);
   --color-ink-0: var(--ink-0);
   --color-ink-1: var(--ink-1);
   --color-ink-2: var(--ink-2);
   --color-ink-3: var(--ink-3);
+  --color-rule: var(--rule);
   --color-signal: var(--signal);
+  --color-accent: var(--accent);
+  /* Kept so older markup that still says void reads the ground. */
+  --color-void: var(--ground);
 
-  /* Display voice: Unbounded, wide and heavy, for every line that leads.
-     Body voice: Archivo (stand-in for the licensed Helvetica Now Display). */
-  --font-display: var(--font-unbounded), "Archivo", "Helvetica Neue", Arial, sans-serif;
   --font-sans: var(--font-archivo), "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, "SFMono-Regular", Menlo, monospace;
 
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Shape system: nothing is enclosed. No borders, no cards, no dividers.
-   The only drawn shape is the signal button (square corners). */
-
 html {
-  scrollbar-color: var(--ink-3) var(--void);
+  scrollbar-color: var(--ink-3) var(--ground);
   overflow-x: clip;
 }
 
 body {
-  background: var(--void);
-  background-image: radial-gradient(120% 90% at 50% 30%, transparent 45%, rgb(11 15 16 / 0.7) 100%);
-  background-attachment: fixed;
+  background: var(--ground);
   color: var(--ink-0);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
@@ -78,7 +85,7 @@ body {
 
 ::selection {
   background: var(--signal);
-  color: var(--void);
+  color: var(--color-petrol);
 }
 
 :focus-visible {
@@ -91,154 +98,133 @@ a {
   text-decoration-thickness: 1px;
 }
 
-/* Voices. A word that still cannot fit breaks rather than runs past the
-   edge (CMS titles can be anything); the sizes below keep that from
-   happening with the site's own copy. */
-.v-display {
-  font-family: var(--font-display);
-  font-weight: 900;
-  line-height: 1;
-  letter-spacing: -0.03em;
-  text-wrap: balance;
-  overflow-wrap: break-word;
-}
-.v-title {
-  font-family: var(--font-display);
-  font-weight: 800;
-  line-height: 1.05;
-  letter-spacing: -0.02em;
-  text-wrap: balance;
-  overflow-wrap: break-word;
-}
+@layer components {
+/* ---------- Voices ---------- */
 
-/* Fit. A display line is as large as its breakpoint allows (--cap, from the
-   scale table) but never larger than lets its longest word sit whole inside
-   the container. Unbounded runs up to 0.78em per lowercase letter; --fit is
-   the letter count of the longest word, set by fit() in components/void.
-   main is the size container; the content column is main less its gutters,
-   capped at the 80rem container. */
-main {
-  container-type: inline-size;
+/* Display: Archivo condensed, heavy, in capitals. Leading stays at 1 so the
+   accents on ENERGÍA or CONSTRUCCIÓN never touch the line above. */
+.v-display {
+  font-family: var(--font-sans);
+  font-weight: 800;
+  font-variation-settings: "wdth" 62;
+  text-transform: uppercase;
+  line-height: 1;
+  letter-spacing: -0.005em;
+  text-wrap: balance;
+  overflow-wrap: break-word;
 }
-:root {
-  --gutter: 2.5rem;
+/* Title: a little wider, for cards, steps, accordion rows and names. */
+.v-title {
+  font-family: var(--font-sans);
+  font-weight: 800;
+  font-variation-settings: "wdth" 75;
+  text-transform: uppercase;
+  line-height: 1.05;
+  letter-spacing: 0;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+.v-num {
+  font-family: var(--font-sans);
+  font-weight: 800;
+  font-variation-settings: "wdth" 62;
+  line-height: 0.92;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+}
+.v-mono {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+  line-height: 1.6;
 }
 @media (min-width: 768px) {
-  :root {
-    --gutter: 4rem;
+  .v-mono {
+    font-size: 0.8125rem;
   }
-}
-.fit {
-  font-size: min(var(--cap), calc((min(100cqi, 80rem) - var(--gutter)) / (var(--fit) * 0.78)));
 }
 .v-body {
   text-wrap: pretty;
 }
-.v-num {
-  font-family: var(--font-display);
-  font-weight: 900;
-  line-height: 0.95;
-  letter-spacing: -0.04em;
-  font-variant-numeric: tabular-nums;
+
+/* Fit. A display line is as large as its breakpoint allows (--cap) but never
+   larger than lets its longest word sit whole in its column. Condensed
+   capitals run up to 0.56em per letter; --fit is the letter count of the
+   longest word (fit() in components/v4). The wrapper .cq is the size
+   container, so the rule works in any column. */
+.cq {
+  container-type: inline-size;
+}
+.fit {
+  font-size: min(var(--cap), calc(100cqi / (var(--fit) * 0.56)));
 }
 
-/* Depth. Every element that matters declares an integer depth; one
-   stylesheet maps it to brightness and letterspacing. The front
-   plane (0) never moves while it is read. */
+/* Depth: brightness steps kept from v3 for elements that recede. */
 [data-depth] {
-  transition:
-    color 500ms var(--ease-out-expo),
-    opacity 500ms var(--ease-out-expo),
-    letter-spacing 500ms var(--ease-out-expo),
-    transform 500ms var(--ease-out-expo);
+  transition: color 500ms var(--ease-out-expo), opacity 500ms var(--ease-out-expo);
 }
 [data-depth="0"] {
   color: var(--ink-0);
 }
 [data-depth="1"] {
   color: var(--ink-1);
-  letter-spacing: 0.005em;
 }
 [data-depth="2"] {
   color: var(--ink-2);
-  letter-spacing: 0.015em;
 }
 [data-depth="3"] {
   color: var(--ink-3);
-  letter-spacing: 0.03em;
 }
 
-/* Scroll parallax rides depth: the further back the plane, the faster it
-   slides away, so the front reads as still. ScrollClock publishes --sy. */
-.plane-1 {
-  transform: translate3d(0, calc(var(--sy) * -0.06px), 0);
-}
-.plane-2 {
-  transform: translate3d(0, calc(var(--sy) * -0.12px), 0);
-}
-.plane-3 {
-  transform: translate3d(0, calc(var(--sy) * -0.2px), 0);
-}
+/* ---------- Photography ---------- */
 
-/* Photos are rear planes washed in petrol, the brand's own tint; depth
-   dims them by opacity. */
-.photo-plane {
-  position: absolute;
-  inset: 0;
+/* Every photo is desaturated and washed in Petróleo. .wash is the in-page
+   variant; .wash-plane sits behind text and fades into the ground. */
+.wash {
+  position: relative;
   overflow: hidden;
-  pointer-events: none;
-  background: var(--void);
+  background: var(--color-petrol);
 }
-.photo-plane img {
-  object-fit: cover;
-  filter: saturate(0.35) contrast(1.05);
+.wash img,
+.wash video {
+  filter: saturate(0.3) contrast(1.08) brightness(0.92);
 }
-.photo-plane::before {
+.wash::after {
   content: "";
   position: absolute;
   inset: 0;
-  z-index: 1;
   background: var(--color-petrol);
   mix-blend-mode: color;
-  opacity: 0.85;
+  opacity: 0.7;
+  pointer-events: none;
+  z-index: 1;
 }
-.photo-plane::after {
+.wash-plane::before {
   content: "";
   position: absolute;
   inset: 0;
   z-index: 2;
-  background: linear-gradient(180deg, rgb(14 46 48 / 0.3) 0%, rgb(14 46 48 / 0.5) 55%, var(--void) 100%);
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgb(11 15 16 / 0.55) 0%, rgb(11 15 16 / 0.15) 60%, transparent 100%),
+    linear-gradient(180deg, rgb(11 15 16 / 0.6) 0%, rgb(11 15 16 / 0.3) 35%, rgb(11 15 16 / 0.55) 70%, var(--ground) 100%);
 }
-.photo-tint {
-  filter: saturate(0.35) contrast(1.05);
-}
-
-/* A photo that sits in the page rather than behind it (service entries):
-   same desaturation, a lighter petrol wash so bright skies stay in the
-   night. No frame, no radius. */
-.photo-wash {
-  position: relative;
-  overflow: hidden;
-}
-.photo-wash img {
-  filter: saturate(0.35) contrast(1.05);
-}
-.photo-wash::after {
+.wash-dim::before {
   content: "";
   position: absolute;
   inset: 0;
-  background: var(--color-petrol);
-  mix-blend-mode: color;
-  opacity: 0.6;
+  z-index: 2;
   pointer-events: none;
+  background: rgb(11 15 16 / 0.55);
 }
 
-/* Long-form text (blog posts from the CMS): body at reading measure, the
-   headings in the title voice, links in the signal. */
+/* ---------- Long-form text (blog posts from the CMS) ---------- */
 .prose-void {
   max-width: 64ch;
-  font-size: 1.25rem;
-  line-height: 1.6;
+  font-size: 1.1875rem;
+  line-height: 1.65;
   color: var(--ink-1);
   text-wrap: pretty;
 }
@@ -246,17 +232,19 @@ main {
   margin-top: 1.25em;
 }
 .prose-void h2 {
-  font-family: var(--font-display);
   font-weight: 800;
-  line-height: 1.05;
-  letter-spacing: -0.02em;
+  font-variation-settings: "wdth" 62;
+  text-transform: uppercase;
+  line-height: 1;
   text-wrap: balance;
   color: var(--ink-0);
-  font-size: 1.875rem;
-  margin-top: 2.5em;
+  font-size: 2.25rem;
+  margin-top: 2.25em;
 }
 .prose-void h3 {
-  font-weight: 700;
+  font-weight: 800;
+  font-variation-settings: "wdth" 75;
+  text-transform: uppercase;
   color: var(--ink-0);
   font-size: 1.375rem;
   margin-top: 2em;
@@ -278,7 +266,7 @@ main {
   padding-left: 1.5em;
 }
 .prose-void ul {
-  list-style: disc;
+  list-style: square;
 }
 .prose-void ol {
   list-style: decimal;
@@ -287,29 +275,49 @@ main {
   margin-top: 0.5em;
 }
 .prose-void li::marker {
-  color: var(--ink-2);
+  color: var(--accent);
 }
 @media (min-width: 768px) {
   .prose-void h2 {
-    font-size: 2.25rem;
+    font-size: 3rem;
   }
 }
 
-/* The mark and anything that must read as lit carries a soft ivory glow. */
+/* ---------- Misc ---------- */
+
 .glow {
-  filter: drop-shadow(0 0 5px rgb(245 248 247 / 0.55)) drop-shadow(0 0 14px rgb(27 188 180 / 0.25));
+  filter: drop-shadow(0 0 5px rgb(245 248 247 / 0.45)) drop-shadow(0 0 14px rgb(27 188 180 / 0.2));
+}
+
+/* Horizontal rail: native scroll, no visible bar, snap per card. */
+.rail {
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+}
+.rail::-webkit-scrollbar {
+  display: none;
+}
+.rail > * {
+  scroll-snap-align: start;
+}
+}
+
+@keyframes tab-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .plane-1,
-  .plane-2,
-  .plane-3 {
-    transform: none;
-  }
   *,
   *::before,
   *::after {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
