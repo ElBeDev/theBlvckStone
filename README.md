@@ -22,3 +22,8 @@ node --env-file=.env.local scripts/seed-services.mjs
 # Blog y testimonios de demostración (inventados, reemplazar antes del lanzamiento)
 node --env-file=.env.local scripts/seed-demo.mjs
 ```
+
+## Dominio
+
+`the-blvckstone.com` está registrado en Neubox y su DNS vive en el cPanel del hosting de Neubox (Zone Editor), no en Vercel. Para la web: `@` A `216.198.79.1` y `64.29.17.1`, `www` CNAME `9f35fb67374e0ab3.vercel-dns-017.com` (redirige a la raíz). El correo sigue en Neubox: MX `mail.the-blvckstone.com`, y `mail` A `65.99.225.24`. No apuntar `mail` ni el MX al dominio raíz, porque la raíz ya no es el servidor de correo.
+

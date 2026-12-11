@@ -45,7 +45,7 @@ Compromisos operativos que sí puede afirmar: evaluación sin costo, comisionami
 
 ## Brand Commitments
 
-- Nombre: **The Blvck Stone** (wordmark "THE BLVCK STONE"). Dominio previsto the-blvckstone.com.
+- Nombre: **The Blvck Stone** (wordmark "THE BLVCK STONE"). Dominio en producción: https://the-blvckstone.com (conectado a Vercel el 2026-12-11; `www` redirige con 308).
 - **Paleta de 11 colores, intocable (confirmado 2026-10-21):** Teal #10767C, Turquesa #1BBCB4, Petróleo #0E2E30, Menta #37E6C4, Ámbar #FFB43D, Coral #FF6A4B, Carbón #1F2A2A, Piedra #6B7A80, Niebla #E7F2F1, Marfil #F5F8F7, Negro base #0B0F10.
 - Logo (dos triángulos entrelazados) y tipografía (Helvetica Now Display, hoy Archivo como sustituto): **abiertos a cambio** en el rediseño (confirmado 2026-10-21). No hay archivo oficial del logo.
 - Tono del brief original: tecnológico, confiable, con énfasis en ingeniería y números. "Juvenil" aparece en el brief pero el usuario primario es un director de planta; se prioriza seriedad técnica.

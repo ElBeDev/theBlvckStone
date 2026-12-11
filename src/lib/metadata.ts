@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { routing } from "@/i18n/routing";
 
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://the-blvck-stone.vercel.app";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://the-blvckstone.com";
 
 export function pageMetadata({
   locale,
