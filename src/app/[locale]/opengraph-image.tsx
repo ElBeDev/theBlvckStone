@@ -54,7 +54,7 @@ export default async function OpenGraphImage({
           flexDirection: "column",
           justifyContent: "space-between",
           padding: 72,
-          background: "linear-gradient(160deg, #0e2e30 0%, #0b0f10 70%)",
+          background: "linear-gradient(160deg, #052e33 0%, #1a1b1b 70%)",
           color: "#f5f8f7",
           fontFamily: "Archivo",
         }}
@@ -66,7 +66,7 @@ export default async function OpenGraphImage({
           alt=""
         />
         <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
-          <div style={{ fontSize: 20, fontFamily: "Mono", letterSpacing: "0.12em", color: "#1bbcb4" }}>{kicker}</div>
+          <div style={{ fontSize: 20, fontFamily: "Mono", letterSpacing: "0.12em", color: "#2fb5af" }}>{kicker}</div>
           <div style={{ fontSize: 104, lineHeight: 1, maxWidth: 1050, fontFamily: "Display", textTransform: "uppercase" }}>{hook}</div>
           <div style={{ fontSize: 28, color: "rgba(245, 248, 247, 0.74)", maxWidth: 900, lineHeight: 1.35 }}>{sub}</div>
         </div>

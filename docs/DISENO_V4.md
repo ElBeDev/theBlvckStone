@@ -59,17 +59,17 @@ Se mantienen de v3: el ámbar como única señal de acción, cero radios, cero s
 
 | Rol | Valor | Uso |
 |---|---|---|
-| Fondo | Negro base #0B0F10 | Todas las páginas |
-| Panel | Carbón #1F2A2A | Paneles insertos (sectores, contacto, cierre de línea), tarjetas de problema al pasar el cursor |
-| Lavado | Petróleo #0E2E30 | Capa `mix-blend-mode: color` sobre cada foto; degradado de las fotos al fondo |
+| Fondo | Negro oficial #1A1B1B | Todas las páginas |
+| Panel | Petróleo oficial #052E33 | Paneles insertos (contacto), tarjetas de problema al pasar el cursor |
+| Lavado | Petróleo oficial #052E33 | Capa `mix-blend-mode: color` sobre cada foto; degradado de las fotos al fondo |
 | Tinta | Marfil #F5F8F7 a 100 / 74 / 50 / 30% | Todo el texto (los cuatro pasos de profundidad de v3 siguen) |
 | Señal | Ámbar #FFB43D | Botón de acción, selección, cursor, foco. Una acción principal por vista |
-| Acento técnico | Turquesa #1BBCB4 | Flecha de etiqueta mono, barras de progreso, pestaña activa, viñetas, icono del acordeón abierto |
-| Marca | Turquesa + Piedra #6B7A80 | Logo |
+| Acento técnico | Turquesa oficial #2FB5AF | Flecha de etiqueta mono, barras de progreso, pestaña activa, viñetas, icono del acordeón abierto |
+| Marca | Logo oficial: turquesa #2FB5AF + marfil sobre oscuro; teal #0B7176, #333333 y negro #1A1B1B sobre claro | Logo |
 | Filete | Marfil al 12% | Bordes de 1 px |
 | Error | Coral #FF6A4B | Solo errores de formulario |
 
-Teal, Menta y Niebla siguen definidos y sin uso en el sitio público.
+Los valores son los del archivo oficial `Paleta de Colores.ai` (aplicados el 2026-12-11). Menta sigue definida y sin uso.
 
 ### Tipografía
 
@@ -265,7 +265,7 @@ Ninguna foto es de proyectos propios. Cuando el cliente entregue fotos de instal
 - `.impeccable/design.json` sigue describiendo v3; regenerarlo si se vuelve a usar Impeccable.
 - La imagen OG usa Archivo Narrow Bold (estática) porque el generador no lee fuentes variables.
 
-- Logo oficial: integrado el 2026-12-11 desde el .ai del cliente. Pendiente decidir si la paleta del sitio se alinea a los valores exactos del archivo oficial (difieren poco del brief).
+- Logo y paleta oficiales integrados el 2026-12-11.
 - Fotos de proyectos reales y casos con cifras: pendientes del cliente.
 - Una sección clara (como la referencia) queda descartada por la decisión de tema oscuro único; si el cliente la quiere ver, se prueba solo en el bloque de proceso.
 - Revisión legal del contenido sensible (inversión a tasa fija, programa de productividad) sigue pendiente.
@@ -277,6 +277,7 @@ Ninguna foto es de proyectos propios. Cuando el cliente entregue fotos de instal
 | 2026-12-11 | Plan v4 escrito; referencia analizada; 50 fotos seleccionadas de Unsplash y optimizadas en `public/images/v4/` |
 | 2026-12-11 | Fases 1 a 8 implementadas: fundaciones, encabezado y pie, inicio completo, contenido extendido ES/EN (`home`, `lines`, `sectors` en `messages/*.json`), cinco páginas de línea, Productos, Soluciones, Nosotros, Contacto, Casos, Blog, Legales, Gracias, 404 e imagen OG. `components/void` retirado. `DESIGN.md` reescrito para v4 |
 | 2026-12-11 | Publicado en producción desde `main`. |
+| 2026-12-11 | Paleta oficial aplicada: fondo negro #1A1B1B, paneles y lavado en petróleo #052E33, acento turquesa #2FB5AF, teal #0B7176 |
 | 2026-12-11 | Logo oficial integrado (vectorial del .ai): encabezado y pie con la versión horizontal, favicon e íconos con el ícono relleno oficial, imagen OG; archivos en `public/brand/` |
 | 2026-12-11 | Hero cambiado: se retira `IntroReel` (tira de fotos chicas) por `HeroSlides` a pantalla completa con fotos que se alternan |
 | 2026-12-11 | Fase 9: lint y build limpios; escaneo sin desbordes horizontales ni palabras partidas en 23 rutas ES/EN a 390, 768, 1024 y 1440 px; revisión visual en escritorio y móvil |

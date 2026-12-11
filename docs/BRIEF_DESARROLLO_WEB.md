@@ -38,6 +38,8 @@
 ## 🎨 IDENTIDAD VISUAL
 
 ### Paleta de Colores (HEX)
+> **Actualización 2026-12-11:** el sitio usa ahora la paleta oficial del archivo `Paleta de Colores.ai`: Turquesa #2FB5AF, Teal #0B7176, Petróleo #052E33, Negro #1A1B1B, Gris claro #E6E6E7, Gris #B4B4B4. Los valores de abajo son los del brief original. Ver PRODUCT.md.
+
 - **Teal Blvck (Primario):** #10767C
 - **Turquesa Vivo (Secundario):** #1BBCB4
 - **Petróleo Profundo (Oscuro):** #0E2E30

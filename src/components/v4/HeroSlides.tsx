@@ -49,8 +49,8 @@ export function HeroSlides({ slides, children }: { slides: HeroSlide[]; children
             </div>
           );
         })}
-        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgb(11_15_16/0.78)_0%,rgb(11_15_16/0.35)_55%,rgb(11_15_16/0.15)_100%)]" />
-        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgb(11_15_16/0.55)_0%,transparent_28%,transparent_55%,rgb(11_15_16/0.85)_88%,var(--ground)_100%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgb(26_27_27/0.78)_0%,rgb(26_27_27/0.35)_55%,rgb(26_27_27/0.15)_100%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgb(26_27_27/0.55)_0%,transparent_28%,transparent_55%,rgb(26_27_27/0.85)_88%,var(--ground)_100%)]" />
       </motion.div>
 
       <motion.div style={{ opacity: fade, y: lift }} className="mx-auto flex h-full max-w-7xl flex-col justify-end px-5 pb-32 md:px-8 md:pb-36">

@@ -3,24 +3,27 @@
 :root {
   color-scheme: dark;
 
-  /* The Blvck Stone brand palette (from the brand brief, locked) */
-  --color-teal: #10767c;
-  --color-turquoise: #1bbcb4;
-  --color-petrol: #0e2e30;
+  /* The Blvck Stone palette. Teal, turquoise, petrol, black, light gray and
+     gray are the exact values of the official "Paleta de Colores.ai"
+     (2026-12-11); amber, coral, mint and ivory come from the brief and have
+     no official counterpart. Carbon and black base are the official black. */
+  --color-teal: #0b7176;
+  --color-turquoise: #2fb5af;
+  --color-petrol: #052e33;
   --color-mint: #37e6c4;
   --color-amber: #ffb43d;
   --color-coral: #ff6a4b;
-  --color-carbon: #1f2a2a;
-  --color-stone: #6b7a80;
-  --color-mist: #e7f2f1;
+  --color-carbon: #1a1b1b;
+  --color-stone: #b4b4b4;
+  --color-mist: #e6e6e7;
   --color-ivory: #f5f8f7;
-  --color-black-base: #0b0f10;
+  --color-black-base: #1a1b1b;
 
-  /* v4 "Sala de control" (docs/DISENO_V4.md). Ground is Negro base, inset
-     panels are Carbón, every photo is washed in Petróleo. One ink at four
+  /* v4 "Sala de control" (docs/DISENO_V4.md). Ground is the official black,
+     inset panels are Petróleo, every photo is washed in Petróleo. One ink at four
      steps, amber is the one action, turquoise is the technical accent. */
   --ground: var(--color-black-base);
-  --panel: var(--color-carbon);
+  --panel: var(--color-petrol);
   --ink-0: var(--color-ivory);
   --ink-1: rgb(245 248 247 / 0.74);
   --ink-2: rgb(245 248 247 / 0.5);
@@ -225,8 +228,8 @@ a {
   z-index: 2;
   pointer-events: none;
   background:
-    linear-gradient(90deg, rgb(11 15 16 / 0.55) 0%, rgb(11 15 16 / 0.15) 60%, transparent 100%),
-    linear-gradient(180deg, rgb(11 15 16 / 0.6) 0%, rgb(11 15 16 / 0.3) 35%, rgb(11 15 16 / 0.55) 70%, var(--ground) 100%);
+    linear-gradient(90deg, rgb(26 27 27 / 0.55) 0%, rgb(26 27 27 / 0.15) 60%, transparent 100%),
+    linear-gradient(180deg, rgb(26 27 27 / 0.6) 0%, rgb(26 27 27 / 0.3) 35%, rgb(26 27 27 / 0.55) 70%, var(--ground) 100%);
 }
 .wash-dim::before {
   content: "";
@@ -234,7 +237,7 @@ a {
   inset: 0;
   z-index: 2;
   pointer-events: none;
-  background: rgb(11 15 16 / 0.55);
+  background: rgb(26 27 27 / 0.55);
 }
 
 /* ---------- Long-form text (blog posts from the CMS) ---------- */

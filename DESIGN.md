@@ -2,17 +2,18 @@
 name: The Blvck Stone
 description: A control room at night. Condensed capitals over a black ground, photos washed in petrol, one amber action, turquoise for the technical detail.
 colors:
-  black-base: "#0b0f10"
-  carbon: "#1f2a2a"
-  petrol: "#0e2e30"
+  black-base: "#1a1b1b"
+  petrol: "#052e33"
+  teal: "#0b7176"
   ivory: "#f5f8f7"
   ivory-74: "rgb(245 248 247 / 0.74)"
   ivory-50: "rgb(245 248 247 / 0.5)"
   ivory-30: "rgb(245 248 247 / 0.3)"
   rule: "rgb(245 248 247 / 0.12)"
   amber: "#ffb43d"
-  turquoise: "#1bbcb4"
-  stone: "#6b7a80"
+  turquoise: "#2fb5af"
+  gray: "#b4b4b4"
+  gray-light: "#e6e6e7"
   coral: "#ff6a4b"
 typography:
   display:
@@ -65,7 +66,7 @@ components:
     icon: "ArrowUpRight 14px in {colors.turquoise}"
   card:
     border: "1px {colors.rule}"
-    hover: "background {colors.carbon}"
+    hover: "background {colors.petrol}"
 ---
 
 # Design System: The Blvck Stone (v4, "Sala de control")
@@ -80,12 +81,12 @@ Constraints that did not change: the 11-colour palette is locked, there is one d
 
 ## Colors
 
-- **Black base** is the ground. **Carbon** fills inset panels (contact block, team and case cells) and card hover. **Petrol** is the wash on every photo (`mix-blend-mode: color`) and the start of the OG gradient.
+- Values are the official "Paleta de Colores.ai" (applied 2026-12-11). **Black** #1A1B1B is the ground. **Petrol** #052E33 fills inset panels (contact block) and card hover, washes every photo (`mix-blend-mode: color`) and starts the OG gradient. Teal #0B7176 and gray-light #E6E6E7 appear in the logo on light grounds and the favicon tile.
 - **Ivory** is the only ink, at 100 / 74 / 50 / 30%. Body copy is never below 74%. 30% only on display sizes.
 - **Amber** is the action: one solid button per view, plus selection, caret and focus ring.
-- **Turquoise** is the technical accent: kicker arrows, progress bars, active tab line, step labels, mono numbering, open accordion icon, list markers.
+- **Turquoise** #2FB5AF is the technical accent: kicker arrows, progress bars, active tab line, step labels, mono numbering, open accordion icon, list markers.
 - **Rule** (ivory 12%) is the only line colour: card borders, hairlines between rows, section dividers.
-- The mark is the client's official artwork (`src/components/brand/`, paths verbatim from the .ai). On the dark site: upper triangle in official turquoise #2FB5AF, lower triangle and name in ivory (`ON_DARK`); on light grounds the master colours teal #0B7176, #333333 and #1A1B1B (`ON_LIGHT`). Favicon and app icons use the official filled icon on #E6E6E7. Coral is for form errors only. Teal, Mint and Mist are unused.
+- The mark is the client's official artwork (`src/components/brand/`, paths verbatim from the .ai). On the dark site: upper triangle in official turquoise #2FB5AF, lower triangle and name in ivory (`ON_DARK`); on light grounds the master colours teal #0B7176, #333333 and #1A1B1B (`ON_LIGHT`). Favicon and app icons use the official filled icon on #E6E6E7. Coral is for form errors only. Mint is unused.
 
 ## Typography
 
