@@ -261,7 +261,7 @@ Ninguna foto es de proyectos propios. Cuando el cliente entregue fotos de instal
 
 ## 10. Abierto
 
-- Vista previa: la rama `redesign-v4` no está desplegada. Producción (`the-blvck-stone.vercel.app`) sigue en v3 hasta que el cliente apruebe.
+- Vista previa de la rama `redesign-v4`: https://the-blvck-stone-git-redesign-v4-bernardps-projects-7a5c462a.vercel.app/es (se actualiza con cada push a la rama). Producción (`the-blvck-stone.vercel.app`) sigue en v3 hasta que el cliente apruebe y se fusione a `main`.
 - `.impeccable/design.json` sigue describiendo v3; regenerarlo si se vuelve a usar Impeccable.
 - La imagen OG usa Archivo Narrow Bold (estática) porque el generador no lee fuentes variables.
 
